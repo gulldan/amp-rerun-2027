@@ -227,6 +227,35 @@ With 23 submissions these comparisons detect only large effects. A null means
 | `Rebell-Leader/AMP-Challenge` | MIT | `c72e34c0` | -0.288 | 6.8 | 5 |
 | `matevz-kovacic/amp-challenge-full-tier` | MIT | `4b64aa8b` | -0.332 | 2.8 | 2 |
 
+## The merged dataset
+
+Every layer is joined into one row per entrant repository in
+[`results/master_table.csv`](results/master_table.csv) — 43 rows, 73 columns —
+with a data dictionary in `results/master_table_dictionary.md`. Coverage differs
+by layer and is carried as explicit flags rather than by dropping rows:
+method descriptors for all 43, a matched writeup for 23, phase 0 outcomes and
+reference measurements for 23. A null means the layer was never collected
+for that row, not that the value is zero.
+
+Writeups were matched to repositories by the repository URL where the writeup
+gives one, and otherwise by team name, model name and distinctive method
+details, keeping only high- and medium-confidence matches. The 27 writeups that
+match no repository in the corpus are kept separately in
+`results/writeups_unmatched.csv`; most describe submissions whose repository is
+private, which the minimum entry tier allowed.
+
+### Where the writeup and the code disagree
+
+For the 23 submissions that have both, the two descriptions agree on the
+generator family in 16 cases and on whether the top-100 selection enforces
+diversity in 17. The disagreements are in `results/declared_versus_code.csv`.
+
+This is an upper bound on substantive divergence, not a measure of it: both
+sides are language-model extractions, so a mismatch can be an extraction error
+on either side as easily as a real difference between what a team wrote and what
+it ran. It is reported because it bounds how much weight the writeup-derived
+columns can carry, and because the cases themselves are worth reading.
+
 ## Reproducing
 
 ```bash
@@ -235,6 +264,7 @@ uv run python scripts/run_phase0.py
 uv run python scripts/run_overlay.py
 uv run python scripts/run_reference_pressure.py
 uv run python scripts/make_figures.py
+uv run python scripts/build_master.py
 ```
 
 Discovery, download and analysis take a few minutes on one core. A `GITHUB_TOKEN`

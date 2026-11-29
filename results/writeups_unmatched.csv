@@ -1,0 +1,28 @@
+team_or_authors,affiliation,generator_family,ranking_oracle_named,mentions_identity_screen,identity_metric_stated,explicit_diversity_step,claims_novelty,reports_validation_run,file
+"Harry, Arsalaan","",diffusion,random forest;LightGBM classifier;cosine-similarity neighbour estimator;ESM-2 esm2_t6_8M_UR50D,true,levenshtein_ratio,true,true,true,amp-harry-arsalaan-writeup.md
+"DeShPet (Marko Njirjak, Goran Mauša, Daniela Kalafatovic)",University of Rijeka - Faculty of Engineering,evolutionary_or_ga,convolutional-bidirectional LSTM classifier,false,not_mentioned,false,false,false,amp-microevolution.md
+"","",diffusion,XGBoost regressor over ESM-2 embeddings (esm2_t12_35M_UR50D) and physicochemical descriptors predicting log10 MIC,true,levenshtein_ratio,true,true,false,cmd-amp-conditioned-masked-discrete-diffusion-wit.md
+"","",rule_based_or_random,"DRAMP-derived linear HC50 model;physicochemical toxicity prior;ESM2-35M plus physicochemical/context ridge ensemble (experimental, not promoted);APEX eight-model MIC ensemble (diagnostic only, not promoted)",true,levenshtein_ratio,true,false,true,deterministic-amp-generation-with-safety-aware-dra.md
+"","",rnn_lstm,DBAASP-trained MIC regressor;DBAASP-trained HC50 regressor;QMAP benchmark homology masks,true,levenshtein_ratio,true,false,true,deterministic-lstm-design-with-michc50-based-cand.md
+"","",hybrid,ESM-2 (facebook/esm2_t6_8M_UR50D);AMP classifier;E. coli activity classifier;S. aureus activity classifier;MIC regressor;HC50 model (excluded from ranking),true,levenshtein_ratio,true,true,false,homology-robust-lightweight-amp-generation-and-mul.md
+"","",rnn_lstm,amPEPpy Random Forest (composition-transition-distribution descriptors),true,levenshtein_ratio,true,false,false,lstm-ae-jitter.md
+VINCI,"",transformer_from_scratch,MLP on ESM-2 + QSAR features;BiLSTM on ESM-2 embeddings,false,not_mentioned,false,true,false,new-writeup-1785835008977.md
+"Siddhant Poudyal, Gautam Ahuja, Chetana Baliga, Aurosikha Das, Saugata Hazra, Rik Ganguly (Hazra Group)",Indian Institute of Technology Roorkee; Ashoka University; Ramaiah University of Applied Sciences,diffusion,MIC regressor/potency ranker,false,not_mentioned,false,false,false,new-writeup-1788465212526.md
+McKinnon,"",diffusion,LLAMP;APEX 1.1;OmegAMP classifier;HemoPI2;ToxinPred3,true,unspecified,true,false,false,new-writeup-1789657381457.md
+Mikita,"",evolutionary_or_ga,"XGBoost regressors (log10 MIC Gram-negative, log10 MIC Gram-positive, log10 HC50)",false,not_mentioned,false,false,false,new-writeup-1789930983541.md
+"","",diffusion,ESM-2 150M embeddings bilinear head (MIC and HC50 scorer),true,levenshtein_ratio,false,false,true,new-writeup-1790453133843.md
+Alireza Noroozi,"",diffusion,Macrel;AMP-Scanner;AMPlify;APEX;HydrAMP,false,not_mentioned,false,false,false,new-writeup-1790578297646.md
+"","",protein_language_model,Eisenberg alpha-helical hydrophobic moment;ESM-2 pseudo-perplexity (facebook/esm2_t6_8M_UR50D);fine-tuned generative likelihood;cationic charge density,true,levenshtein_ratio,true,true,false,new-writeup-1790598607680.md
+"","",transformer_from_scratch,gradient-boosted regressors,true,unspecified,true,false,false,new-writeup-1790615374823.md
+Voka/HSE Team,"",evolutionary_or_ga,amPEPpy;AMPredictor;AMPlify;in-house ESM-2/XGBoost per-strain MIC ensemble,true,unspecified,true,true,true,new-writeup-1790617455101.md
+CadenTann,"",protein_language_model,APEX;ANIA,true,levenshtein_ratio,false,true,true,new-writeup-1790631208922.md
+"","",transformer_from_scratch,APEX-pathogen;ESM-2 (facebook/esm2_t12_35M_UR50D);gradient-boosted ensembles (DBAASP/GRAMPA/HemoPI2-trained),true,levenshtein_ratio,true,true,false,new-writeup-1790644987297.md
+"","",transformer_from_scratch,GRAMPA;HemoPI2,false,not_mentioned,true,true,false,new-writeup-1790711653619.md
+AMP2027,"",vae,APEX-pathogen,true,levenshtein_ratio,false,false,false,new-writeup-1790765710680.md
+"Team Dino - Jongwon Im, Hannah Kim, Linda Chen","",transformer_from_scratch,ESM2-650M;APEX;MBC-Attention;AMPredictor;Deep-AMP,true,levenshtein_ratio,true,false,true,new-writeup-1790796514911.md
+"","",evolutionary_or_ga,APEX-pathogen (Wan et al. 2024),true,levenshtein_ratio,true,true,true,phage-lysin-evolutionary-generator.md
+"","",protein_language_model,Ridge regression (overall MIC);Ridge regression (Gram-positive);Ridge regression (Gram-negative);Ridge regression (ESKAPE-genus);Ridge regression (hemolytic HC50),true,levenshtein_ratio,true,true,false,plm-guided-masked-resampling-for-antimicrobial-pep.md
+"","",protein_language_model,tsAMP-CS;LLAMP;APEX;Deep-AMP,true,levenshtein_ratio,true,false,false,plum-generation-with-staged-antimicrobial-peptide.md
+hironakayama,"",diffusion,APEX;five supervised MIC predictors (physicochemical features or ESM2 representations),true,unspecified,true,false,true,robust-apex-qd-reproducible-amp-generation-with-c.md
+The AMPliFires,"",diffusion,APEX (Wan et al. 2024),true,levenshtein_ratio,true,false,false,the-amplifiers.md
+"","",hybrid,category-balanced metric percentiles,true,levenshtein_ratio,true,false,false,vq-vae-and-dima-for-amp-candidate-generation.md

@@ -1,0 +1,443 @@
+[
+ {
+  "file": "amp-challenge-complete-submission.md",
+  "title": "AMP Challenge complete submission",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/amp-challenge-complete-submission",
+  "github": [
+   "lakshgoel5/amp_challenge"
+  ],
+  "chars": 10117
+ },
+ {
+  "file": "amp-challenge-druggable.md",
+  "title": "AMP Challenge- Druggable",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/amp-challenge-druggable",
+  "github": [],
+  "chars": 2327
+ },
+ {
+  "file": "amp-ctmc-2027.md",
+  "title": "AMP-CTMC-2027",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/amp-ctmc-2027",
+  "github": [
+   "harshmulodhia/amp-ctmc-2027",
+   "harshmulodhia/amp-ctmc-2027.git"
+  ],
+  "chars": 9190
+ },
+ {
+  "file": "amp-diffusion-with-evolutionary-refinement-and-ape.md",
+  "title": "AMP-Diffusion with Evolutionary Refinement and APEX Reranking",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/amp-diffusion-with-evolutionary-refinement-and-ape",
+  "github": [],
+  "chars": 4090
+ },
+ {
+  "file": "amp-harry-arsalaan-writeup.md",
+  "title": "Evolutionary diffusion",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/amp-harry-arsalaan-writeup",
+  "github": [],
+  "chars": 6842
+ },
+ {
+  "file": "amp-microevolution.md",
+  "title": "AMP-Microevolution",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/amp-microevolution",
+  "github": [],
+  "chars": 5995
+ },
+ {
+  "file": "ampforge-compact-conditional-peptide-lm-with-byte.md",
+  "title": "AMPforge: compact conditional peptide LM with byte-identical reproducibility",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/ampforge-compact-conditional-peptide-lm-with-byte",
+  "github": [
+   "fakhretdinov-a/ampforge"
+  ],
+  "chars": 7067
+ },
+ {
+  "file": "ampgpt2-submission.md",
+  "title": "AmpGPT2 (IMI M\u00fcnster)",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/ampgpt2-submission",
+  "github": [],
+  "chars": 2672
+ },
+ {
+  "file": "ampsequill-writing-a-50000-peptide-library-with.md",
+  "title": "AMPsequill: Writing a 50,000-Peptide Library with ESM-C",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/ampsequill-writing-a-50000-peptide-library-with",
+  "github": [
+   "li-lab-sjtu/xamp"
+  ],
+  "chars": 5417
+ },
+ {
+  "file": "challenge-submission.md",
+  "title": "Challenge Submission",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/challenge-submission",
+  "github": [
+   "dumeinstein/amp-challenge-submission"
+  ],
+  "chars": 3462
+ },
+ {
+  "file": "cmd-amp-conditioned-masked-discrete-diffusion-wit.md",
+  "title": "CMD-AMP: Conditioned Masked Discrete Diffusion for Antimicrobial Peptide Design",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/cmd-amp-conditioned-masked-discrete-diffusion-wit",
+  "github": [],
+  "chars": 7153
+ },
+ {
+  "file": "collagen-domain-adapted-amp-generation.md",
+  "title": "Collagen-domain-adapted AMP generation",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/collagen-domain-adapted-amp-generation",
+  "github": [
+   "scottjarmusch/collagen-amp-challenge-2027"
+  ],
+  "chars": 6723
+ },
+ {
+  "file": "consensus-AMP-library.md",
+  "title": "Consensus AMP Library: Reproducible Generation and Diverse Selection",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/consensus-AMP-library",
+  "github": [
+   "matevz-kovacic/amp-challenge-full-tier"
+  ],
+  "chars": 6346
+ },
+ {
+  "file": "deterministic-amp-generation-with-safety-aware-dra.md",
+  "title": "Deterministic AMP generation with safety-aware DRAMP reranking",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/deterministic-amp-generation-with-safety-aware-dra",
+  "github": [
+   "eightmm/amp-challenge"
+  ],
+  "chars": 5322
+ },
+ {
+  "file": "deterministic-lstm-design-with-michc50-based-cand.md",
+  "title": "Deterministic LSTM design with MIC/HC50-based candidate ranking",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/deterministic-lstm-design-with-michc50-based-cand",
+  "github": [],
+  "chars": 7583
+ },
+ {
+  "file": "esmc-flow.md",
+  "title": "Charge-steered ESM-C masked flow with held-out library selection",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/esmc-flow",
+  "github": [],
+  "chars": 8059
+ },
+ {
+  "file": "homology-robust-lightweight-amp-generation-and-mul.md",
+  "title": "Homology-Robust Lightweight AMP Generation and Multi-Objective Ranking",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/homology-robust-lightweight-amp-generation-and-mul",
+  "github": [],
+  "chars": 3980
+ },
+ {
+  "file": "hydramp-hybrid.md",
+  "title": "HydrAMP-Hybrid: Deterministic Hybrid Generative AMP Design",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/hydramp-hybrid",
+  "github": [],
+  "chars": 2772
+ },
+ {
+  "file": "hydramp-reproducible-amp-generation.md",
+  "title": "Reproducible Antimicrobial Peptide Generation with a HydrAMP-Based Pipeline",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/hydramp-reproducible-amp-generation",
+  "github": [],
+  "chars": 2977
+ },
+ {
+  "file": "hydramp-template-submission.md",
+  "title": "HydrAMP (Template submission)",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/hydramp-template-submission",
+  "github": [],
+  "chars": 2377
+ },
+ {
+  "file": "lstm-ae-jitter.md",
+  "title": "LSTM + AE jitter",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/lstm-ae-jitter",
+  "github": [],
+  "chars": 4396
+ },
+ {
+  "file": "new-writeup-1785835008977.md",
+  "title": "Generating antimicrobial peptides via genomic transfer learning",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1785835008977",
+  "github": [],
+  "chars": 7725
+ },
+ {
+  "file": "new-writeup-1788014330168.md",
+  "title": "Deterministic Blending of Autoregressive Generators for the AMP Challenge",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1788014330168",
+  "github": [
+   "littlestronomer/amp_challenge_2027"
+  ],
+  "chars": 7986
+ },
+ {
+  "file": "new-writeup-1788164275654.md",
+  "title": "Robust public-data AMP design with identity-aware model ensembles",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1788164275654",
+  "github": [
+   "facebookresearch/esm",
+   "fethian/amp-challenge-2027-full-track",
+   "ibpa/arcadiamp",
+   "soedinglab/mmseqs2"
+  ],
+  "chars": 21529
+ },
+ {
+  "file": "new-writeup-1788465212526.md",
+  "title": "Conditional Latent Diffusion on a Property-Agnostic VAE with a Potency Ranker",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1788465212526",
+  "github": [
+   "siddhantp2807/amp-challenge-2027"
+  ],
+  "chars": 2036
+ },
+ {
+  "file": "new-writeup-1788876948783.md",
+  "title": "PersiPep: Multi-Objective Generative Design of Antimicrobial Peptides",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1788876948783",
+  "github": [],
+  "chars": 1512
+ },
+ {
+  "file": "new-writeup-1789657381457.md",
+  "title": "AMP - McKinnon",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1789657381457",
+  "github": [],
+  "chars": 1433
+ },
+ {
+  "file": "new-writeup-1789930983541.md",
+  "title": "ampsir: training-free AMP library design by importance resampling",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1789930983541",
+  "github": [],
+  "chars": 1657
+ },
+ {
+  "file": "new-writeup-1790453133843.md",
+  "title": "GDSBM-AMP: Discrete Schr\u00f6dinger Bridge for Antibacterial Peptide Design",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790453133843",
+  "github": [],
+  "chars": 8489
+ },
+ {
+  "file": "new-writeup-1790578297646.md",
+  "title": "AMP-DiT: Antimicrobial Peptide Design with AMP-classifier Conditional Diffusion",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790578297646",
+  "github": [],
+  "chars": 2356
+ },
+ {
+  "file": "new-writeup-1790598607680.md",
+  "title": "AMP Challenge 2027",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790598607680",
+  "github": [],
+  "chars": 1539
+ },
+ {
+  "file": "new-writeup-1790615374823.md",
+  "title": "Antimicrobial peptide design",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790615374823",
+  "github": [],
+  "chars": 2019
+ },
+ {
+  "file": "new-writeup-1790617455101.md",
+  "title": "Voka/HSE Team at AMP Challenge: Scoring our own library with the real benchmark.",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790617455101",
+  "github": [],
+  "chars": 8223
+ },
+ {
+  "file": "new-writeup-1790621817769.md",
+  "title": "Antimicrobial Peptide Design with ProGen2 and Evolutionary Search",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790621817769",
+  "github": [],
+  "chars": 3610
+ },
+ {
+  "file": "new-writeup-1790631208922.md",
+  "title": "AMP-Prompt with a frozen APEX and ANIA consensus selector (seed 42)",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790631208922",
+  "github": [
+   "cadentann/amp-challenge-2027-entry",
+   "jkwang93/amp-designer"
+  ],
+  "chars": 8653
+ },
+ {
+  "file": "new-writeup-1790644987297.md",
+  "title": "Antimicrobial peptide design by distribution matching",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790644987297",
+  "github": [],
+  "chars": 6422
+ },
+ {
+  "file": "new-writeup-1790648908333.md",
+  "title": "Distribution-Matched Antimicrobial Peptide Library Design",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790648908333",
+  "github": [
+   "braxtonmensah/amp-challenge-2027-entry",
+   "braxtonmensah/amp-challenge-2027-entry-lm"
+  ],
+  "chars": 27102
+ },
+ {
+  "file": "new-writeup-1790711653619.md",
+  "title": "Peptide transformer with selection tuned to measured activity",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790711653619",
+  "github": [],
+  "chars": 3401
+ },
+ {
+  "file": "new-writeup-1790733397663.md",
+  "title": "AMP Design with Diffusion, ProtGPT2-LoRA and GFlowNet",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790733397663",
+  "github": [],
+  "chars": 3617
+ },
+ {
+  "file": "new-writeup-1790765710680.md",
+  "title": "AMP2027 solution",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790765710680",
+  "github": [],
+  "chars": 1765
+ },
+ {
+  "file": "new-writeup-1790772940345.md",
+  "title": "MOME-Diffusion: Evolutionary Search for Broad-Spectrum Antimicrobials",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790772940345",
+  "github": [],
+  "chars": 2544
+ },
+ {
+  "file": "new-writeup-1790793936903.md",
+  "title": "LOGolas for Generative Antimicrobial Peptide Design",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790793936903",
+  "github": [],
+  "chars": 6239
+ },
+ {
+  "file": "new-writeup-1790796514911.md",
+  "title": "Matching the distribution instead of ranking it",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790796514911",
+  "github": [
+   "impala9397-hub/amp-challenge-dino"
+  ],
+  "chars": 10422
+ },
+ {
+  "file": "new-writeup-1790799006325.md",
+  "title": "Wet-lab-calibrated composition ranking for generative AMP design",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790799006325",
+  "github": [],
+  "chars": 3700
+ },
+ {
+  "file": "new-writeup-1790804182132.md",
+  "title": "AMPLattice",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/new-writeup-1790804182132",
+  "github": [
+   "facebookresearch/esm",
+   "jieluyan/mbc-attention"
+  ],
+  "chars": 5877
+ },
+ {
+  "file": "pepglider-model.md",
+  "title": "PepGlider model",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/pepglider-model",
+  "github": [],
+  "chars": 8332
+ },
+ {
+  "file": "peptide-antimicrobial-library-by-set-level-selecti.md",
+  "title": "Peptide Antimicrobial Library by Set-Level Selection",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/peptide-antimicrobial-library-by-set-level-selecti",
+  "github": [
+   "unnir/amp-novelty"
+  ],
+  "chars": 13008
+ },
+ {
+  "file": "phage-lysin-evolutionary-generator.md",
+  "title": "Phage Lysin Evolutionary Generator",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/phage-lysin-evolutionary-generator",
+  "github": [
+   "gbouras13/phold"
+  ],
+  "chars": 10283
+ },
+ {
+  "file": "physicochemically-conditioned-generation-of-antimi.md",
+  "title": "Physicochemically Conditioned Generation of Antimicrobial Peptides",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/physicochemically-conditioned-generation-of-antimi",
+  "github": [
+   "ai-chem/amp_competition.git"
+  ],
+  "chars": 5830
+ },
+ {
+  "file": "plm-guided-masked-resampling-for-antimicrobial-pep.md",
+  "title": "PLM-Guided Masked Resampling for Antimicrobial Peptide Design",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/plm-guided-masked-resampling-for-antimicrobial-pep",
+  "github": [],
+  "chars": 5430
+ },
+ {
+  "file": "plum-generation-with-staged-antimicrobial-peptide.md",
+  "title": "PLUM generation with staged antimicrobial peptide selection",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/plum-generation-with-staged-antimicrobial-peptide",
+  "github": [
+   "whippeddev/amp-challenge-2027"
+  ],
+  "chars": 5230
+ },
+ {
+  "file": "qiushi-amp-conditional-generation.md",
+  "title": "Qiushi AMP: Conditional Generation with Multi-Objective Selection",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/qiushi-amp-conditional-generation",
+  "github": [
+   "qingquan173/qiushi-amp-challenge"
+  ],
+  "chars": 9321
+ },
+ {
+  "file": "robust-apex-qd-reproducible-amp-generation-with-c.md",
+  "title": "Robust APEX-QD: Reproducible AMP Generation with Consensus Ranking",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/robust-apex-qd-reproducible-amp-generation-with-c",
+  "github": [
+   "hirofuminakayama/amp-2026-submission"
+  ],
+  "chars": 3453
+ },
+ {
+  "file": "silp-for-amp-design.md",
+  "title": "Self-imitation learning for AMP design (SIL-AMP)",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/silp-for-amp-design",
+  "github": [],
+  "chars": 7759
+ },
+ {
+  "file": "the-amplifiers.md",
+  "title": "The AMPliFires\ud83d\udd25",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/the-amplifiers",
+  "github": [],
+  "chars": 1776
+ },
+ {
+  "file": "vq-vae-and-dima-for-amp-candidate-generation.md",
+  "title": "Two Paths Through Antimicrobial Peptide Space",
+  "url": "https://www.kaggle.com/competitions/amp-challenge/writeups/vq-vae-and-dima-for-amp-candidate-generation",
+  "github": [],
+  "chars": 2505
+ }
+]

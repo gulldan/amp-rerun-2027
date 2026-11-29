@@ -1,0 +1,188 @@
+[
+ {
+  "repo": "cadentann/amp-challenge-2027-entry",
+  "exists": true,
+  "fork": false,
+  "lic": "MIT",
+  "branch": "main",
+  "has_generate": false,
+  "has_lock": true,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ },
+ {
+  "repo": "dumEinstein/amp-challenge-submission",
+  "exists": true,
+  "fork": false,
+  "lic": "MIT",
+  "branch": "main",
+  "has_generate": true,
+  "has_lock": false,
+  "has_pair": true,
+  "lib": [
+   [
+    "library_50k.fasta",
+    1539638
+   ]
+  ],
+  "top": [
+   [
+    "top100.fasta",
+    3025
+   ]
+  ]
+ },
+ {
+  "repo": "eightmm/amp-challenge",
+  "exists": true,
+  "fork": false,
+  "lic": "MIT",
+  "branch": "main",
+  "has_generate": false,
+  "has_lock": true,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ },
+ {
+  "repo": "hirofuminakayama/amp-2026-submission",
+  "exists": true,
+  "fork": false,
+  "lic": "MIT",
+  "branch": "submission-v1",
+  "has_generate": true,
+  "has_lock": true,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ },
+ {
+  "repo": "IBPA/ARCADIAMP",
+  "exists": true,
+  "fork": false,
+  "lic": "Apache-2.0",
+  "branch": "main",
+  "has_generate": false,
+  "has_lock": false,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ },
+ {
+  "repo": "impala9397-hub/amp-challenge-dino",
+  "exists": true,
+  "fork": false,
+  "lic": "MIT",
+  "branch": "main",
+  "has_generate": false,
+  "has_lock": true,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ },
+ {
+  "repo": "jieluyan/MBC-Attention",
+  "exists": true,
+  "fork": false,
+  "lic": null,
+  "branch": "main",
+  "has_generate": false,
+  "has_lock": false,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ },
+ {
+  "repo": "jkwang93/AMP-Designer",
+  "exists": true,
+  "fork": false,
+  "lic": "MIT",
+  "branch": "main",
+  "has_generate": false,
+  "has_lock": false,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ },
+ {
+  "repo": "Li-Lab-SJTU/XAMP",
+  "exists": true,
+  "fork": false,
+  "lic": null,
+  "branch": "main",
+  "has_generate": false,
+  "has_lock": false,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ },
+ {
+  "repo": "matevz-kovacic/amp-challenge-full-tier",
+  "exists": true,
+  "fork": false,
+  "lic": "MIT",
+  "branch": "main",
+  "has_generate": true,
+  "has_lock": true,
+  "has_pair": true,
+  "lib": [
+   [
+    "generate/library.fasta",
+    1916925
+   ]
+  ],
+  "top": [
+   [
+    "generate/top.fasta",
+    3738
+   ]
+  ]
+ },
+ {
+  "repo": "Qingquan173/qiushi-amp-challenge",
+  "exists": true,
+  "fork": false,
+  "lic": "NOASSERTION",
+  "branch": "main",
+  "has_generate": false,
+  "has_lock": true,
+  "has_pair": true,
+  "lib": [
+   [
+    "submission/library.fasta",
+    1611988
+   ]
+  ],
+  "top": [
+   [
+    "submission/top.fasta",
+    2548
+   ]
+  ]
+ },
+ {
+  "repo": "siddhantp2807/amp-challenge-2027",
+  "exists": true,
+  "fork": true,
+  "lic": "BSD-3-Clause",
+  "branch": "main",
+  "has_generate": true,
+  "has_lock": true,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ },
+ {
+  "repo": "soedinglab/MMseqs2",
+  "exists": true,
+  "fork": false,
+  "lic": "MIT",
+  "branch": "master",
+  "has_generate": false,
+  "has_lock": false,
+  "has_pair": false,
+  "lib": [],
+  "top": []
+ }
+]

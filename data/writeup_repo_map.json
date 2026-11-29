@@ -1,0 +1,338 @@
+[
+ {
+  "repo": "lakshgoel5/amp_challenge",
+  "confidence": "high",
+  "evidence": "Repository: https://github.com/lakshgoel5/amp_challenge",
+  "file": "amp-challenge-complete-submission.md"
+ },
+ {
+  "repo": "227BaronChen/ampsequill-amp-challenge-2027",
+  "confidence": "high",
+  "evidence": "Author \"Yu-Hsin Chen\" matches team name \"BaronChen\" in repo 227BaronChen/ampsequill-amp-challenge-2027",
+  "file": "amp-challenge-druggable.md"
+ },
+ {
+  "repo": "HarshMulodhia/amp-ctmc-2027",
+  "confidence": "high",
+  "evidence": "Repository: https://github.com/HarshMulodhia/amp-ctmc-2027",
+  "file": "amp-ctmc-2027.md"
+ },
+ {
+  "repo": "dumEinstein/amp-challenge-submission",
+  "confidence": "medium",
+  "evidence": "frozen release name \"amp-challenge-submission-v1\" matches repo naming \"amp-challenge-submission\"",
+  "file": "amp-diffusion-with-evolutionary-refinement-and-ape.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No matching team name, repo URL, or distinctive identifier found in the writeup corresponding to any candidate",
+  "file": "amp-harry-arsalaan-writeup.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No team name \"DeShPet\", authors, or GA+CNN-BiLSTM method details match any candidate repo name",
+  "file": "amp-microevolution.md"
+ },
+ {
+  "repo": "Fakhretdinov-A/ampforge",
+  "confidence": "high",
+  "evidence": "Title: \"AMPforge: compact conditional peptide LM with byte-identical reproducibility\" matches repo name ampforge",
+  "file": "ampforge-compact-conditional-peptide-lm-with-byte.md"
+ },
+ {
+  "repo": "seclemens/AmpGPT2-AMP-Challenge-2027-Submission-test",
+  "confidence": "high",
+  "evidence": "Model name \"AmpGPT2\" and repo matches seclemens/AmpGPT2-AMP-Challenge-2027-Submission-test",
+  "file": "ampgpt2-submission.md"
+ },
+ {
+  "repo": "227BaronChen/ampsequill-amp-challenge-2027",
+  "confidence": "high",
+  "evidence": "Team/project name \"AMPsequill\" matches repository name ampsequill-amp-challenge-2027",
+  "file": "ampsequill-writing-a-50000-peptide-library-with.md"
+ },
+ {
+  "repo": "dumEinstein/amp-challenge-submission",
+  "confidence": "high",
+  "evidence": "https://github.com/dumEinstein/amp-challenge-submission",
+  "file": "challenge-submission.md"
+ },
+ {
+  "repo": "jieluyan/Diff-AmPEP50",
+  "confidence": "low",
+  "evidence": "No direct repo/team name match found; writeup describes 'CMD-AMP' masked discrete diffusion model, not matching any candidate distinctly",
+  "file": "cmd-amp-conditioned-masked-discrete-diffusion-wit.md"
+ },
+ {
+  "repo": "scottjarmusch/collagen-amp-challenge-2027",
+  "confidence": "high",
+  "evidence": "Public repository: https://github.com/scottjarmusch/collagen-amp-challenge-2027",
+  "file": "collagen-domain-adapted-amp-generation.md"
+ },
+ {
+  "repo": "matevz-kovacic/amp-challenge-full-tier",
+  "confidence": "high",
+  "evidence": "https://github.com/matevz-kovacic/amp-challenge-full-tier/releases/tag/v1.1.0",
+  "file": "consensus-AMP-library.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "Repository URL given as https://github.com/eightmm/amp-challenge, which does not match any candidate full_name in the list.",
+  "file": "deterministic-amp-generation-with-safety-aware-dra.md"
+ },
+ {
+  "repo": "matevz-kovacic/amp-challenge-full-tier",
+  "confidence": "low",
+  "evidence": "No distinctive repo name, team, or model name matches explicitly in the writeup",
+  "file": "deterministic-lstm-design-with-michc50-based-cand.md"
+ },
+ {
+  "repo": "eamag/esmc-flow-amp",
+  "confidence": "high",
+  "evidence": "filename esmc-flow.md and writeup URL slug 'esmc-flow', model ESM-C 300M masked flow",
+  "file": "esmc-flow.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "Writeup states the code is in a \"linked private GitHub repository\" not matching any candidate; no team name, repo URL, or distinctive identifier in the writeup corresponds to any entry in the candidate list.",
+  "file": "homology-robust-lightweight-amp-generation-and-mul.md"
+ },
+ {
+  "repo": "tsato2202/amp-challenge-hydramp-submission",
+  "confidence": "high",
+  "evidence": "Repository name matches \"HydrAMP-Hybrid\" method combining HydrAMP cVAE with Markov model",
+  "file": "hydramp-hybrid.md"
+ },
+ {
+  "repo": "tsato2202/amp-challenge-hydramp-submission",
+  "confidence": "high",
+  "evidence": "Author \"tsato_20260107\" matches repo owner tsato2202; HydrAMP-based pipeline matches \"amp-challenge-hydramp-submission\"",
+  "file": "hydramp-reproducible-amp-generation.md"
+ },
+ {
+  "repo": "tsato2202/amp-challenge-hydramp-submission",
+  "confidence": "high",
+  "evidence": "\"HydrAMP (Template submission)\" writeup title matches repo name \"amp-challenge-hydramp-submission\"",
+  "file": "hydramp-template-submission.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No team name, repo URL, or model name distinctive enough to match any candidate",
+  "file": "lstm-ae-jitter.md"
+ },
+ {
+  "repo": "ai-chem/AMP_competition",
+  "confidence": "low",
+  "evidence": "No explicit team name 'VINCI' or repo URL found matching any candidate; no strong match identified",
+  "file": "new-writeup-1785835008977.md"
+ },
+ {
+  "repo": "littlestronomer/amp_challenge_2027",
+  "confidence": "high",
+  "evidence": "Repository: https://github.com/littlestronomer/amp_challenge_2027, Team: littlestronomer",
+  "file": "new-writeup-1788014330168.md"
+ },
+ {
+  "repo": "Fethian/amp-challenge-2027-full-track",
+  "confidence": "high",
+  "evidence": "https://github.com/Fethian/amp-challenge-2027-full-track/blob/main/figures/public_model_and_portfolio_results.png",
+  "file": "new-writeup-1788164275654.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "Repo URL https://github.com/siddhantp2807/amp-challenge-2027 and team name \"Hazra Group\" do not appear in the candidate list",
+  "file": "new-writeup-1788465212526.md"
+ },
+ {
+  "repo": "CBB-University-of-Tehran/PersiPep-AMP-Challenge-2027",
+  "confidence": "high",
+  "evidence": "Team/project name \"PersiPep\" matches repo name PersiPep-AMP-Challenge-2027",
+  "file": "new-writeup-1788876948783.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No team name \"McKinnon\", repo URL, or distinctive method name in the writeup matches any candidate repo name in the list",
+  "file": "new-writeup-1789657381457.md"
+ },
+ {
+  "repo": "unnir/amp-novelty",
+  "confidence": "low",
+  "evidence": "No direct match found; writeup describes 'ampsir' method by author Mikita, no matching repo name or team in candidate list",
+  "file": "new-writeup-1789930983541.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No repository URL, team name, or distinctive identifier in the writeup (GDSBM-AMP, MadSBM) matches any candidate repo name in the list",
+  "file": "new-writeup-1790453133843.md"
+ },
+ {
+  "repo": "Vsemmir13/amp-challenge-2026-ampdiffusion",
+  "confidence": "low",
+  "evidence": "No direct repo URL, team name, or author match found; writeup describes AMP-DiT diffusion transformer conditioned on Macrel, not matching any candidate distinctly",
+  "file": "new-writeup-1790578297646.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No repository, team name, or model name (\"AmphiProt-LM\") matches any candidate full_name in the list.",
+  "file": "new-writeup-1790598607680.md"
+ },
+ {
+  "repo": "unnir/amp-novelty",
+  "confidence": "low",
+  "evidence": "No explicit repo/team name match; distinctive method details (Chebyshev scalarisation, Mahalanobis gate, negative results) don't directly correspond to any candidate name",
+  "file": "new-writeup-1790615374823.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No repository URL, team name (Voka/HSE), or matching distinctive identifier found in the candidate list",
+  "file": "new-writeup-1790617455101.md"
+ },
+ {
+  "repo": "XiaoqiongXia/amp-challenge-2027-ApexMO",
+  "confidence": "medium",
+  "evidence": "APEX ensemble provides predicted MIC values for 11 pathogens; MAP-Elites grid and DPP selector matches \"ApexMO\" naming",
+  "file": "new-writeup-1790621817769.md"
+ },
+ {
+  "repo": "unnir/amp-novelty",
+  "confidence": "low",
+  "evidence": "No distinctive team/model name in candidate list matches \"AMP-Prompt/APEX/ANIA consensus selector\"; no strong match found",
+  "file": "new-writeup-1790631208922.md"
+ },
+ {
+  "repo": "eamag/esmc-flow-amp",
+  "confidence": "low",
+  "evidence": "No strong matching evidence found; writeup describes distribution-matching language model with APEX/ESM-2 but no explicit repo/team name match",
+  "file": "new-writeup-1790644987297.md"
+ },
+ {
+  "repo": "braxtonmensah/amp-challenge-2027-entry",
+  "confidence": "high",
+  "evidence": "https://github.com/braxtonmensah/amp-challenge-2027-entry (public, MIT)",
+  "file": "new-writeup-1790648908333.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No team name, repo URL, or model name in writeup matches any candidate; generic technical description only.",
+  "file": "new-writeup-1790711653619.md"
+ },
+ {
+  "repo": "grimmlab/silo-amp-design",
+  "confidence": "medium",
+  "evidence": "Combines AMP-Diffusion, ProtGPT2-LoRA, and GRU-based GFlowNet with ESM2 embeddings and random-forest MIC prediction for diversity-aware selection",
+  "file": "new-writeup-1790733397663.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No team name, repo URL, or model name in writeup matches any candidate distinctively; generic VAE method description insufficient to match.",
+  "file": "new-writeup-1790765710680.md"
+ },
+ {
+  "repo": "aaravm/anti-microbial-peptide",
+  "confidence": "high",
+  "evidence": "Author name \"Aarav Mehta\" matches username aaravm",
+  "file": "new-writeup-1790772940345.md"
+ },
+ {
+  "repo": "grzegorzrzrz/LOGolas-amp-challenge-2027",
+  "confidence": "high",
+  "evidence": "\"LOGolas for Generative Antimicrobial Peptide Design\" title matches repo name LOGolas-amp-challenge-2027",
+  "file": "new-writeup-1790793936903.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "Repository URL https://github.com/impala9397-hub/amp-challenge-dino (Team Dino) does not appear in the candidate list",
+  "file": "new-writeup-1790796514911.md"
+ },
+ {
+  "repo": "eamag/esmc-flow-amp",
+  "confidence": "medium",
+  "evidence": "Use of ESM Cambrian (ESMC) 600M selectivity model matches 'esmc-flow-amp' repo name",
+  "file": "new-writeup-1790799006325.md"
+ },
+ {
+  "repo": "aishwaryanaidu14/AMPLattice",
+  "confidence": "high",
+  "evidence": "Title \"# AMPLattice\" matches repository name aishwaryanaidu14/AMPLattice",
+  "file": "new-writeup-1790804182132.md"
+ },
+ {
+  "repo": "gwiazale/pepglider",
+  "confidence": "high",
+  "evidence": "Model name \"PepGlider\" matches repo gwiazale/pepglider",
+  "file": "pepglider-model.md"
+ },
+ {
+  "repo": "unnir/amp-novelty",
+  "confidence": "high",
+  "evidence": "GitHub: https://github.com/unnir/amp-novelty (private repository)",
+  "file": "peptide-antimicrobial-library-by-set-level-selecti.md"
+ },
+ {
+  "repo": "unnir/amp-novelty",
+  "confidence": "low",
+  "evidence": "No direct team/repo name match found in writeup; no distinctive identifier ties to a specific candidate repo",
+  "file": "phage-lysin-evolutionary-generator.md"
+ },
+ {
+  "repo": "ai-chem/AMP_competition",
+  "confidence": "high",
+  "evidence": "https://github.com/ai-chem/AMP_competition.git",
+  "file": "physicochemically-conditioned-generation-of-antimi.md"
+ },
+ {
+  "repo": "unnir/amp-novelty",
+  "confidence": "low",
+  "evidence": "No explicit team/repo name given in writeup; no strong distinctive match found among candidates",
+  "file": "plm-guided-masked-resampling-for-antimicrobial-pep.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "https://github.com/whippeddev/amp-challenge-2027",
+  "file": "plum-generation-with-staged-antimicrobial-peptide.md"
+ },
+ {
+  "repo": "Qingquan173/qiushi-amp-challenge",
+  "confidence": "high",
+  "evidence": "https://github.com/Qingquan173/qiushi-amp-challenge",
+  "file": "qiushi-amp-conditional-generation.md"
+ },
+ {
+  "repo": "Vsemmir13/amp-challenge-2026-ampdiffusion",
+  "confidence": "low",
+  "evidence": "Uses AMP-Diffusion method, but writeup links to github.com/hirofuminakayama/amp-2026-submission which is not in the candidate list",
+  "file": "robust-apex-qd-reproducible-amp-generation-with-c.md"
+ },
+ {
+  "repo": "XiaoqiongXia/amp-challenge-2027-ApexMO",
+  "confidence": "medium",
+  "evidence": "Use of APEX Pathogen model for MIC prediction, matching \"ApexMO\" repo naming",
+  "file": "silp-for-amp-design.md"
+ },
+ {
+  "repo": "",
+  "confidence": "none",
+  "evidence": "No matching team name, repo URL, or model name (\"The AMPliFires\", CPL-Diff activation steering) found among candidate repositories.",
+  "file": "the-amplifiers.md"
+ },
+ {
+  "repo": "unnir/amp-novelty",
+  "confidence": "low",
+  "evidence": "No explicit team/repo name given; writeup describes VQ-VAE and DiMA generators with no matching distinctive identifiers in candidate list",
+  "file": "vq-vae-and-dima-for-amp-candidate-generation.md"
+ }
+]
