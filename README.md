@@ -1,7 +1,11 @@
 # amp-rerun
 
-Independent re-evaluation of public [AMP Challenge 2027](https://github.com/szczurek-lab/amp-challenge-2027)
-submissions.
+Independent re-evaluation of public AMP Challenge 2027 submissions.
+
+- Competition: [kaggle.com/competitions/amp-challenge](https://www.kaggle.com/competitions/amp-challenge) · [challenge website](https://szczurek-lab.github.io/amp-challenge-website/)
+- Submission format and validator: [szczurek-lab/amp-challenge-2027](https://github.com/szczurek-lab/amp-challenge-2027)
+- Official evaluation framework: [szczurek-lab/seqme](https://github.com/szczurek-lab/seqme)
+- Challenge description: Szczurek et al., *Genome Biology* 27:360 (2026), [doi:10.1186/s13059-026-04316-3](https://doi.org/10.1186/s13059-026-04316-3)
 
 The challenge asked entrants to generate a library of 50,000 antimicrobial
 peptides and to rank a top-100 from it. Entrants had to publish a reproducible
@@ -57,6 +61,20 @@ read here, only the sequences, so the degeneracy of a ranker with respect to
 length and charge cannot be quantified from this phase alone. Nor is
 hemolysis-side saturation assessed. Both need the submissions to be executed,
 which is phase 1.
+
+## Relation to the official evaluation
+
+The organisers screen the full 50,000-sequence libraries with seqme for
+diversity, novelty and physicochemical properties, and check novelty against
+DBAASP, dbAMP and APD. That screening characterises each library. It does not
+characterise the step between the library and the top-100, which is where a
+ranking policy acts and where the numbers above are measured.
+
+seqme's `Diversity` is the mean normalised pairwise Levenshtein distance within
+one set of sequences — the same quantity the redundancy column reports, but
+applied to a single set. What this repository adds is the paired form: the top
+list against a size-matched random draw from the library that produced it, so
+the comparison is not confounded by set size.
 
 ## Submissions analysed
 
