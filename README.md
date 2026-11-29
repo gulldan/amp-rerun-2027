@@ -244,6 +244,11 @@ match no repository in the corpus are kept separately in
 `results/writeups_unmatched.csv`; most describe submissions whose repository is
 private, which the minimum entry tier allowed.
 
+Coverage of the two layers overlaps only partly: 23 repositories have a
+writeup and 23 have phase 0 outcomes, but only **13** have both. Ten measured
+submissions have no writeup at all, so any comparison between what a team wrote
+and what its artefacts show rests on those 13 rows, not on 23.
+
 ### Where the writeup and the code disagree
 
 For the 23 submissions that have both, the two descriptions agree on the
