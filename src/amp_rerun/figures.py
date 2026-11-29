@@ -240,9 +240,16 @@ def redundancy_scatter(table: pl.DataFrame, path: str | pathlib.Path) -> None:
     ax.set_ylim(lo, hi)
     ax.set_xlabel("Mean pairwise similarity, 100 random library sequences")
     ax.set_ylabel("Mean pairwise similarity, ranked top-100")
+    n_total = len(y)
+    n_above = int((y > x).sum())
+    n_strong = int(strong.sum())
+    lead = (
+        "Every top list is more redundant than its own library"
+        if n_above == n_total
+        else f"{n_above} of {n_total} top lists are more redundant than their own library"
+    )
     ax.set_title(
-        "Every top list is more redundant than its own library;\n"
-        "17 of 20 by more than three standard deviations",
+        f"{lead};\n{n_strong} of {n_total} by more than three standard deviations",
         loc="left",
     )
     handles = [
