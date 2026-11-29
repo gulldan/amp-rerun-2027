@@ -1,0 +1,143 @@
+"""Figures for the phase 0 selection analysis."""
+from __future__ import annotations
+
+import pathlib
+
+import matplotlib as mpl
+import matplotlib.pyplot as plt
+import numpy as np
+import polars as pl
+
+from .diagnostics import DELTA_MEDIUM, library_similarity_baseline, mean_pairwise_similarity
+from .fasta_io import read_fasta_report
+from .properties import DESCRIPTORS, describe
+
+PRETTY = {
+    "length": "length",
+    "net_charge": "net charge",
+    "charge_per_residue": "charge\nper residue",
+    "kr_fraction": "K+R\nfraction",
+    "hydrophobic_fraction": "hydrophobic\nfraction",
+    "aromatic_fraction": "aromatic\nfraction",
+    "gravy": "GRAVY",
+    "hydrophobic_moment": "hydrophobic\nmoment",
+}
+ACCENT = "#C44E52"
+NEUTRAL = "#4C72B0"
+
+
+def _owner(repo: str) -> str:
+    return repo.split("/")[0]
+
+
+def _labels(repos: list[str]) -> list[str]:
+    """Owner names, disambiguated when one owner submitted twice."""
+    seen: dict[str, int] = {}
+    out = []
+    for r in repos:
+        name = _owner(r)
+        seen[name] = seen.get(name, 0) + 1
+        out.append(name if seen[name] == 1 else f"{name} ({seen[name]})")
+    return out
+
+
+def shift_heatmap(table: pl.DataFrame, path: str | pathlib.Path) -> None:
+    """Cliff's delta for every descriptor and every submission."""
+    t = table.sort("delta_charge_per_residue", descending=True)
+    mat = np.column_stack([t[f"delta_{d}"].to_numpy() for d in DESCRIPTORS])
+    rows = _labels(t["repo"].to_list())
+
+    fig, ax = plt.subplots(figsize=(7.6, 6.4))
+    lim = float(np.abs(mat).max())
+    im = ax.imshow(mat, cmap="RdBu_r", vmin=-lim, vmax=lim, aspect="auto")
+    ax.set_xticks(range(len(DESCRIPTORS)))
+    ax.set_xticklabels([PRETTY[d] for d in DESCRIPTORS])
+    ax.set_yticks(range(len(rows)))
+    ax.set_yticklabels(rows)
+    ax.tick_params(axis="x", top=True, labeltop=True, bottom=False, labelbottom=False)
+    for i in range(mat.shape[0]):
+        for j in range(mat.shape[1]):
+            v = mat[i, j]
+            strong = abs(v) >= 0.6 * lim
+            ax.text(j, i, f"{v:+.2f}", ha="center", va="center", fontsize=5.5,
+                    color="white" if strong else "0.15",
+                    weight="bold" if abs(v) >= DELTA_MEDIUM else "normal")
+    ax.set_xticks(np.arange(-0.5, mat.shape[1], 1), minor=True)
+    ax.set_yticks(np.arange(-0.5, mat.shape[0], 1), minor=True)
+    ax.grid(which="minor", color="white", lw=0.8)
+    ax.tick_params(which="minor", length=0)
+    for s in ax.spines.values():
+        s.set_visible(False)
+    cb = fig.colorbar(im, ax=ax, fraction=0.03, pad=0.02)
+    cb.set_label("Cliff's $\\delta$, top-100 vs library\n(positive = selection increases the property)")
+    cb.outline.set_visible(False)
+    ax.set_title("Selection acts mostly on charge and hydrophobicity;\n"
+                 "bold cells are medium or larger effects", loc="left", pad=36)
+    fig.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(fig)
+
+
+def distribution_panels(records: list[dict], path: str | pathlib.Path,
+                        descriptor: str = "charge_per_residue",
+                        label: str = "charge per residue") -> None:
+    """What a Cliff's delta of a given size looks like in the raw distribution."""
+    fig, axes = plt.subplots(len(records), 1, figsize=(5.4, 1.35 * len(records)),
+                             sharex=True)
+    for ax, rec in zip(np.atleast_1d(axes), records):
+        lib, top = rec["library"], rec["top"]
+        bins = np.linspace(min(lib.min(), top.min()), max(lib.max(), top.max()), 60)
+        ax.hist(lib, bins=bins, density=True, color="0.82", edgecolor="none")
+        ax.hist(top, bins=bins, density=True, histtype="step", color=ACCENT, lw=1.4)
+        ax.set_yticks([])
+        ax.spines["left"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+        ax.spines["top"].set_visible(False)
+        ax.text(0.015, 0.86, f"{rec['label']}   $\\delta$ = {rec['delta']:+.2f}",
+                transform=ax.transAxes, va="top", fontsize=7)
+    np.atleast_1d(axes)[-1].set_xlabel(label)
+    np.atleast_1d(axes)[0].set_title(
+        "Ranking ranges from near-total separation to none at all", loc="left")
+    handles = [mpl.patches.Patch(facecolor="0.82", label="library (50,000)"),
+               mpl.lines.Line2D([], [], color=ACCENT, lw=1.4, label="ranked top-100")]
+    np.atleast_1d(axes)[0].legend(handles=handles, frameon=False, fontsize=6,
+                                  loc="upper right", borderpad=0.2)
+    fig.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(fig)
+
+
+def redundancy_scatter(table: pl.DataFrame, path: str | pathlib.Path) -> None:
+    """Top-100 self-similarity against the library it was drawn from."""
+    x = table["library_pairwise_similarity"].to_numpy()
+    y = table["top_pairwise_similarity"].to_numpy()
+    sd = table["library_pairwise_similarity_sd"].to_numpy()
+    z = table["similarity_excess_z"].to_numpy()
+    labels = _labels(table["repo"].to_list())
+
+    fig, ax = plt.subplots(figsize=(5.6, 5.0))
+    lo = min(x.min(), y.min()) - 0.02
+    hi = max(x.max(), y.max()) + 0.02
+    ax.plot([lo, hi], [lo, hi], color="0.45", lw=0.9, ls="--", zorder=1)
+    ax.text(hi, hi, "no change  ", ha="right", va="bottom", color="0.45", fontsize=6,
+            rotation=45, rotation_mode="anchor")
+    strong = z > 3
+    ax.errorbar(x[strong], y[strong], xerr=sd[strong], fmt="o", ms=5, color=ACCENT,
+                ecolor="0.7", elinewidth=0.8, capsize=0, zorder=3)
+    ax.errorbar(x[~strong], y[~strong], xerr=sd[~strong], fmt="o", ms=5, mfc="white",
+                mec=NEUTRAL, mew=1.1, ecolor="0.7", elinewidth=0.8, capsize=0, zorder=3)
+    order = np.argsort(z)
+    for i in list(order[:2]) + list(order[-3:]):
+        ax.annotate(labels[i], (x[i], y[i]), textcoords="offset points",
+                    xytext=(7, -1), fontsize=6, color="0.25")
+    ax.set_xlim(lo, hi)
+    ax.set_ylim(lo, hi)
+    ax.set_xlabel("Mean pairwise similarity, 100 random library sequences")
+    ax.set_ylabel("Mean pairwise similarity, ranked top-100")
+    ax.set_title("Every top list is more redundant than its own library;\n"
+                 "17 of 20 by more than three standard deviations", loc="left")
+    handles = [mpl.lines.Line2D([], [], marker="o", ls="", color=ACCENT, ms=5,
+                                label="excess > 3 SD"),
+               mpl.lines.Line2D([], [], marker="o", ls="", mfc="white", mec=NEUTRAL,
+                                mew=1.1, color="none", ms=5, label="within 3 SD")]
+    ax.legend(handles=handles, frameon=False, loc="upper left", fontsize=6)
+    fig.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(fig)

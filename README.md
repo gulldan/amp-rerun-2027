@@ -41,10 +41,23 @@ Across 20 submissions that ship both files:
   followed by hydrophobic fraction (11). In 3 submissions no
   descriptor shifts at all.
 
-![Selection shift across submissions](results/phase0_selection_shift.png)
+![Cliff's delta for every descriptor and submission](results/fig1_shift_heatmap.png)
 
-Open circles are negligible-to-small effects, filled circles medium or larger.
-The right panel is on a symmetric-log scale.
+*Selection pulls on several properties at once, and not always in the same
+direction. `jieluyan` raises charge per residue by delta = +0.91 while lowering
+length (-0.70) and GRAVY (-0.76): the ranker took short, highly charged, less
+hydrophobic sequences. `Rebell-Leader` does the opposite on length (+0.87) with
+no charge-density shift.*
+
+![Library and top-100 distributions for four submissions](results/fig2_distributions.png)
+
+*What the effect size means in the raw data, for four submissions spanning the
+range.*
+
+![Top-100 self-similarity against library baseline](results/fig3_redundancy.png)
+
+*The redundancy result in its natural units. Horizontal bars are the standard
+deviation over 20 size-matched random draws from each library.*
 
 **Interpretation, and its limits.** A ranker that concentrates its top list on
 short, highly charged, mutually similar sequences is behaving the way a
