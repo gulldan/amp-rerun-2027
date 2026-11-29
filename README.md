@@ -127,8 +127,9 @@ not required.
 
 No third-party sequence data is redistributed. `data/manifest.json` records the
 repository, file path and commit SHA of every analysed file, and the fetcher
-pulls them from GitHub at that pinned commit. Two of the analysed repositories
-carry no license statement; their contents are referenced, never copied here.
+pulls them from GitHub at that pinned commit. Of the 20 analysed repositories,
+16 are MIT, 3 are BSD-3-Clause and one carries no license statement; contents
+are referenced, never copied here.
 
 ## Method notes
 
