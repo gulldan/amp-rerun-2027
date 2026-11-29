@@ -1,0 +1,182 @@
+[
+ {
+  "repo": "227BaronChen/ampsequill-amp-challenge-2027",
+  "license": "MIT",
+  "commit": "ab404a8cdf378e291a527135875455dbc038cb2c",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/227BaronChen__ampsequill-amp-challenge-2027.library.fasta",
+  "top_file": "data/raw/227BaronChen__ampsequill-amp-challenge-2027.top.fasta"
+ },
+ {
+  "repo": "whippeddev/amp-challenge-2027",
+  "license": "MIT",
+  "commit": "ee8f41b4f4ba02d54023b20a86bddfd015fb0ded",
+  "library_path": "results/reference_run/library.fasta",
+  "top_path": "results/reference_run/top.fasta",
+  "library_file": "data/raw/whippeddev__amp-challenge-2027.library.fasta",
+  "top_file": "data/raw/whippeddev__amp-challenge-2027.top.fasta"
+ },
+ {
+  "repo": "seclemens/AmpGPT2-AMP-Challenge-2027-Submission-test",
+  "license": "MIT",
+  "commit": "010398e17e3fd815190b8f56badb522eabfe5349",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/seclemens__AmpGPT2-AMP-Challenge-2027-Submission-test.library.fasta",
+  "top_file": "data/raw/seclemens__AmpGPT2-AMP-Challenge-2027-Submission-test.top.fasta"
+ },
+ {
+  "repo": "nahatav/amp-challenge-2027",
+  "license": "MIT",
+  "commit": "8e9fe39fda0c0cd1d9140ac966c4693b5d933cac",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/nahatav__amp-challenge-2027.library.fasta",
+  "top_file": "data/raw/nahatav__amp-challenge-2027.top.fasta"
+ },
+ {
+  "repo": "reeshabh-rk/amp-challenge-2027",
+  "license": "MIT",
+  "commit": "b80973aea3cbf0a0827cd51bd9933880670df2f9",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/reeshabh-rk__amp-challenge-2027.library.fasta",
+  "top_file": "data/raw/reeshabh-rk__amp-challenge-2027.top.fasta"
+ },
+ {
+  "repo": "BeeMaxim/amp-challenge-solution",
+  "license": "MIT",
+  "commit": "400adb934e6bb33e6e3f9916357172a6cc5fc222",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/BeeMaxim__amp-challenge-solution.library.fasta",
+  "top_file": "data/raw/BeeMaxim__amp-challenge-solution.top.fasta"
+ },
+ {
+  "repo": "lakshgoel5/amp_challenge",
+  "license": "BSD-3-Clause",
+  "commit": "6ffb3fd1e39db0545f68827252f0b955ba84fb26",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/lakshgoel5__amp_challenge.library.fasta",
+  "top_file": "data/raw/lakshgoel5__amp_challenge.top.fasta"
+ },
+ {
+  "repo": "braxtonmensah/amp-challenge-2027-entry-lm",
+  "license": "MIT",
+  "commit": "dd88890d3d920ab735e595063b139e8a316f66f8",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/braxtonmensah__amp-challenge-2027-entry-lm.library.fasta",
+  "top_file": "data/raw/braxtonmensah__amp-challenge-2027-entry-lm.top.fasta"
+ },
+ {
+  "repo": "braxtonmensah/amp-challenge-2027-entry",
+  "license": "MIT",
+  "commit": "79d2cf6a1b4f60cd69338a7212b925a5e4b3fc11",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/braxtonmensah__amp-challenge-2027-entry.library.fasta",
+  "top_file": "data/raw/braxtonmensah__amp-challenge-2027-entry.top.fasta"
+ },
+ {
+  "repo": "Fethian/amp-challenge-2027-full-track",
+  "license": "BSD-3-Clause",
+  "commit": "05243acbfaf4423c540a48ba67b7c77e367f7c14",
+  "library_path": "frozen_library.fasta",
+  "top_path": "frozen_top100.fasta",
+  "library_file": "data/raw/Fethian__amp-challenge-2027-full-track.library.fasta",
+  "top_file": "data/raw/Fethian__amp-challenge-2027-full-track.top.fasta"
+ },
+ {
+  "repo": "XiaoqiongXia/amp-challenge-2027-ApexMO",
+  "license": null,
+  "commit": "82b01b3ef1c5d6ece0ee82825efcf8a76123369a",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/XiaoqiongXia__amp-challenge-2027-ApexMO.library.fasta",
+  "top_file": "data/raw/XiaoqiongXia__amp-challenge-2027-ApexMO.top.fasta"
+ },
+ {
+  "repo": "Ragnk95/amp-challenge-2027_Francos_Group",
+  "license": "MIT",
+  "commit": "fc902e4ba1ca8dbac85c82c787ab7341d08e8978",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top100_ranked.fasta",
+  "library_file": "data/raw/Ragnk95__amp-challenge-2027_Francos_Group.library.fasta",
+  "top_file": "data/raw/Ragnk95__amp-challenge-2027_Francos_Group.top.fasta"
+ },
+ {
+  "repo": "CBB-University-of-Tehran/PersiPep-AMP-Challenge-2027",
+  "license": "BSD-3-Clause",
+  "commit": "f67909c1241498adadae9afcd6e0449ec47f4f11",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/CBB-University-of-Tehran__PersiPep-AMP-Challenge-2027.library.fasta",
+  "top_file": "data/raw/CBB-University-of-Tehran__PersiPep-AMP-Challenge-2027.top.fasta"
+ },
+ {
+  "repo": "eamag/esmc-flow-amp",
+  "license": "MIT",
+  "commit": "789f1ed568c089927eac82c94306f8dca5093330",
+  "library_path": "data/final/library.fasta",
+  "top_path": "data/final/top.fasta",
+  "library_file": "data/raw/eamag__esmc-flow-amp.library.fasta",
+  "top_file": "data/raw/eamag__esmc-flow-amp.top.fasta"
+ },
+ {
+  "repo": "Rebell-Leader/AMP-Challenge",
+  "license": "MIT",
+  "commit": "c72e34c0806dfcb18a2e6b0c2d5b05656c4af527",
+  "library_path": "submission/ClaudeAMP_library_50k.fasta",
+  "top_path": "submission/ClaudeAMP_therapeutic_top100.fasta",
+  "library_file": "data/raw/Rebell-Leader__AMP-Challenge.library.fasta",
+  "top_file": "data/raw/Rebell-Leader__AMP-Challenge.top.fasta"
+ },
+ {
+  "repo": "ai-chem/AMP_competition",
+  "license": "MIT",
+  "commit": "4f9b3de192b22c06587770795bfb001bf85273c7",
+  "library_path": "legacy3/library.fasta",
+  "top_path": "legacy3/top.fasta",
+  "library_file": "data/raw/ai-chem__AMP_competition.library.fasta",
+  "top_file": "data/raw/ai-chem__AMP_competition.top.fasta"
+ },
+ {
+  "repo": "unnir/amp-novelty",
+  "license": "MIT",
+  "commit": "7108860efaa5837e0a052c31e5467b8807799391",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/unnir__amp-novelty.library.fasta",
+  "top_file": "data/raw/unnir__amp-novelty.top.fasta"
+ },
+ {
+  "repo": "jieluyan/Diff-AmPEP50",
+  "license": "MIT",
+  "commit": "069461a03a2070f543e70c85a63888e00f4af20c",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/jieluyan__Diff-AmPEP50.library.fasta",
+  "top_file": "data/raw/jieluyan__Diff-AmPEP50.top.fasta"
+ },
+ {
+  "repo": "RishyanthReddy/amp-challenge-public",
+  "license": "MIT",
+  "commit": "3d20dec874d4bea43382ec7a9e21c2210fd0405a",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/RishyanthReddy__amp-challenge-public.library.fasta",
+  "top_file": "data/raw/RishyanthReddy__amp-challenge-public.top.fasta"
+ },
+ {
+  "repo": "Ascaris-Equi/ampres",
+  "license": "MIT",
+  "commit": "28c951834296705d4af78c7ac8330c4e0399966b",
+  "library_path": "checkpoint/library.fasta",
+  "top_path": "checkpoint/top.fasta",
+  "library_file": "data/raw/Ascaris-Equi__ampres.library.fasta",
+  "top_file": "data/raw/Ascaris-Equi__ampres.top.fasta"
+ }
+]
