@@ -157,6 +157,20 @@ are referenced, never copied here.
 - **Cliff's delta threshold** of 0.33 follows Romano et al. (2006) for a medium
   effect. It is declared before the analysis, not chosen from the results.
 
+## Development
+
+Lint, formatting and type checks are strict and enforced in CI:
+
+```bash
+uv run ruff check src scripts
+uv run ruff format --check src scripts
+uv run ty check src scripts --error all
+```
+
+Ruff runs with `select = ["ALL"]`; the only lint rules switched off are the two
+that contradict the formatter and the per-file copyright header. `ty` runs with
+every rule raised to error, and warnings fail the run.
+
 ## Status
 
 Phase 0 is complete. Phase 1 — executing the submissions, checking byte-level

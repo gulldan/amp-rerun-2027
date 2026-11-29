@@ -7,11 +7,14 @@ higher than a randomly drawn library sequence, minus the reverse. It needs no
 distributional assumption and is insensitive to the very unequal group sizes
 here (typically 100 against 50 000).
 """
+
 from __future__ import annotations
 
 import numpy as np
 from rapidfuzz.distance import Indel
-from rapidfuzz import process as rf_process
+
+# rapidfuzz exposes `process` lazily, so the symbol is invisible to static analysis.
+from rapidfuzz.process import cdist  # ty: ignore[possibly-missing-import]
 from scipy import stats
 
 from .properties import DESCRIPTORS, describe
@@ -20,6 +23,9 @@ from .properties import DESCRIPTORS, describe
 # |delta| >= 0.33 to a medium or larger effect; it is used here as the
 # pre-declared cutoff for "the selection shifted this property".
 DELTA_MEDIUM = 0.33
+
+# A pairwise similarity needs at least one pair.
+MIN_SEQUENCES_FOR_PAIRS = 2
 
 
 def cliffs_delta(top: np.ndarray, library: np.ndarray) -> float:
@@ -31,9 +37,8 @@ def cliffs_delta(top: np.ndarray, library: np.ndarray) -> float:
     return float(2.0 * u / (n1 * n2) - 1.0)
 
 
-def mean_pairwise_similarity(seqs: list[str], seed: int = 0,
-                             max_n: int = 100) -> float:
-    """Mean pairwise Levenshtein ratio within a set of sequences.
+def mean_pairwise_similarity(seqs: list[str], seed: int = 0, max_n: int = 100) -> float:
+    """Compute the mean pairwise Levenshtein ratio within a set of sequences.
 
     Uses the indel-based normalised similarity, which is what
     ``Levenshtein.ratio`` computes and what the challenge rules refer to as the
@@ -42,17 +47,20 @@ def mean_pairwise_similarity(seqs: list[str], seed: int = 0,
     rng = np.random.default_rng(seed)
     if len(seqs) > max_n:
         seqs = [seqs[i] for i in rng.choice(len(seqs), max_n, replace=False)]
-    if len(seqs) < 2:
+    if len(seqs) < MIN_SEQUENCES_FOR_PAIRS:
         return float("nan")
-    m = rf_process.cdist(seqs, seqs, scorer=Indel.normalized_similarity, workers=-1)
+    m = cdist(seqs, seqs, scorer=Indel.normalized_similarity, workers=-1)
     iu = np.triu_indices(len(seqs), k=1)
     return float(m[iu].mean())
 
 
-def library_similarity_baseline(seqs: list[str], n_draws: int = 20,
-                                size: int = 100, seed: int = 0) -> tuple[float, float]:
-    """Mean and standard deviation of within-sample similarity for random
-    draws from the library, matched in size to the top list."""
+def library_similarity_baseline(
+    seqs: list[str], n_draws: int = 20, size: int = 100, seed: int = 0
+) -> tuple[float, float]:
+    """Describe within-sample similarity for size-matched random library draws.
+
+    Returns the mean and the standard deviation over ``n_draws`` draws.
+    """
     rng = np.random.default_rng(seed)
     vals = []
     for _ in range(n_draws):
@@ -61,8 +69,8 @@ def library_similarity_baseline(seqs: list[str], n_draws: int = 20,
     return float(np.mean(vals)), float(np.std(vals, ddof=1))
 
 
-def pair_integrity(library: list[str], top: list[str]) -> dict:
-    """Check that a committed top list actually belongs to its committed library.
+def pair_integrity(library: list[str], top: list[str]) -> dict[str, float | bool]:
+    """Check that a committed top list belongs to its committed library.
 
     Repositories commit whatever run they happened to keep, and a top list may
     come from a different run than the library stored beside it. A top list
@@ -79,11 +87,12 @@ def pair_integrity(library: list[str], top: list[str]) -> dict:
     }
 
 
-def diagnose(library: list[str], top: list[str], seed: int = 0) -> dict:
+def diagnose(library: list[str], top: list[str], seed: int = 0) -> dict[str, object]:
     """Run the full battery for one submission."""
     lib_d = describe(library)
     top_d = describe(top)
-    row: dict[str, float | int | str] = {
+    deltas: dict[str, float] = {}
+    row: dict[str, object] = {
         "n_library": len(library),
         "n_top": len(top),
     }
@@ -91,7 +100,8 @@ def diagnose(library: list[str], top: list[str], seed: int = 0) -> dict:
     for name in DESCRIPTORS:
         row[f"lib_{name}"] = float(np.mean(lib_d[name]))
         row[f"top_{name}"] = float(np.mean(top_d[name]))
-        row[f"delta_{name}"] = cliffs_delta(top_d[name], lib_d[name])
+        deltas[name] = cliffs_delta(top_d[name], lib_d[name])
+        row[f"delta_{name}"] = deltas[name]
 
     top_sim = mean_pairwise_similarity(top, seed=seed)
     base_mean, base_sd = library_similarity_baseline(library, seed=seed)
@@ -100,7 +110,7 @@ def diagnose(library: list[str], top: list[str], seed: int = 0) -> dict:
     row["library_pairwise_similarity_sd"] = base_sd
     row["similarity_excess_z"] = ((top_sim - base_mean) / base_sd) if base_sd > 0 else float("nan")
 
-    shifted = [n for n in DESCRIPTORS if abs(row[f"delta_{n}"]) >= DELTA_MEDIUM]
+    shifted = [n for n in DESCRIPTORS if abs(deltas[n]) >= DELTA_MEDIUM]
     row["n_descriptors_shifted"] = len(shifted)
     row["shifted_descriptors"] = ";".join(shifted)
     return row

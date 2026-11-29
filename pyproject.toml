@@ -20,3 +20,45 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/amp_rerun"]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+    "ty>=0.0.113",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "scripts"]
+extend-exclude = ["data", "results", "articles"]
+
+[tool.ruff.lint]
+# Everything, then subtract only what is incoherent or actively wrong here.
+select = ["ALL"]
+ignore = [
+    "COM812",  # trailing-comma rule that fights the formatter
+    "ISC001",  # implicit string concat rule that fights the formatter
+    "CPY001",  # per-file copyright headers; the repository has a LICENSE instead
+]
+
+[tool.ruff.lint.per-file-ignores]
+# The scripts are command-line entry points: printing is their job, and they
+# need a path shim to import the package without being installed.
+"scripts/*" = ["T201", "E402"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.ruff.lint.pylint]
+max-args = 6
+
+[tool.ruff.format]
+docstring-code-format = true
+
+[tool.ty.environment]
+python-version = "3.11"
+
+[tool.ty.terminal]
+# Warnings are failures: no diagnostic is allowed to accumulate silently.
+error-on-warning = true
