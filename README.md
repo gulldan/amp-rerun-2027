@@ -251,7 +251,8 @@ and what its artefacts show rests on those 13 rows, not on 23.
 
 ### Where the writeup and the code disagree
 
-For the 23 submissions that have both, the two descriptions agree on the
+For the 23 repositories that have both a writeup and a description derived
+from their code — not the same 23 that have phase 0 outcomes — the two agree on the
 generator family in 16 cases and on whether the top-100 selection enforces
 diversity in 17. The disagreements are in `results/declared_versus_code.csv`.
 
