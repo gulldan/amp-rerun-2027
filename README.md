@@ -289,7 +289,8 @@ analysed file, and the fetcher pulls them from GitHub at that pinned commit.
 
 ## Development
 
-Lint, formatting and type checks are strict and enforced in CI:
+Lint, formatting and type checks are strict. There is no CI; run them locally
+before committing:
 
 ```bash
 uv run ruff check src scripts
