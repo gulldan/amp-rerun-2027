@@ -1,0 +1,378 @@
+{
+ "APEX": {
+  "resolved": false
+ },
+ "HemoPI2": {
+  "resolved": true,
+  "title": "HemoPI2: Prediction of hemolytic peptides and their hemolytic concentration",
+  "year": 2026,
+  "cited_by": 0,
+  "doi": "https://doi.org/10.5281/zenodo.19725421",
+  "authors": [
+   "Anand Singh Rathore",
+   "Gajendra P. S. Raghava"
+  ],
+  "institutions": [
+   "Indraprastha Institute of Information Technology Delhi"
+  ]
+ },
+ "amPEPpy": {
+  "resolved": true,
+  "title": "amPEPpy 1.0: a portable and accurate antimicrobial peptide prediction tool",
+  "year": 2020,
+  "cited_by": 137,
+  "doi": "https://doi.org/10.1093/bioinformatics/btaa917",
+  "authors": [
+   "Travis J. Lawrence",
+   "Dana L. Carper",
+   "Margaret K. Spangler",
+   "Alyssa A. Carrell",
+   "Tom\u00e1s A. Rush",
+   "Stephen J. Minter",
+   "David J. Weston",
+   "Jessy Labb\u00e9"
+  ],
+  "institutions": [
+   "Cryomagnetics (United States)",
+   "Oak Ridge National Laboratory"
+  ]
+ },
+ "AMPlify": {
+  "resolved": false
+ },
+ "AMPredictor": {
+  "resolved": false
+ },
+ "HydrAMP": {
+  "resolved": true,
+  "title": "Discovering highly potent antimicrobial peptides with deep generative model HydrAMP",
+  "year": 2023,
+  "cited_by": 297,
+  "doi": "https://doi.org/10.1038/s41467-023-36994-z",
+  "authors": [
+   "Paulina Szymczak",
+   "Marcin Mo\u017cejko",
+   "Tomasz Grzegorzek",
+   "Rados\u0142aw Jurczak",
+   "Marta Bauer",
+   "Damian Neubauer",
+   "Karol Sikora",
+   "Micha\u0142 Michalski",
+   "Jacek Sroka",
+   "Piotr Setny",
+   "Wojciech Kamysz",
+   "Ewa Szczurek"
+  ],
+  "institutions": [
+   "Gda\u0144sk Medical University",
+   "Nvidia (United States)",
+   "University of Warsaw"
+  ]
+ },
+ "AMP-Diffusion": {
+  "resolved": true,
+  "title": "AMP-Diffusion: Integrating Latent Diffusion with Protein Language Models for Antimicrobial Peptide Generation",
+  "year": 2024,
+  "cited_by": 48,
+  "doi": "https://doi.org/10.1101/2024.03.03.583201",
+  "authors": [
+   "Tianlai Chen",
+   "Pranay Vure",
+   "Rishab Pulugurta",
+   "Pranam Chatterjee"
+  ],
+  "institutions": [
+   "Duke University"
+  ]
+ },
+ "OmegAMP": {
+  "resolved": true,
+  "title": "OmegAMP: Targeted AMP Discovery via Biologically Informed Generation",
+  "year": 2026,
+  "cited_by": 9,
+  "doi": "https://doi.org/10.48550/arxiv.2504.17247",
+  "authors": [
+   "Soares, Diogo",
+   "Leon Hetzel",
+   "Paulina Szymczak",
+   "Marcelo D. T. Torres",
+   "Sommer, Johanna",
+   "C\u00e9sar de la Fuente\u2010N\u00fa\u00f1ez",
+   "Theis, Fabian",
+   "Stephan G\u00fcnnemann",
+   "Ewa Szczurek"
+  ],
+  "institutions": [
+   "Helmholtz Munich",
+   "Technical University of Munich",
+   "University of Warsaw"
+  ]
+ },
+ "AMP Scanner": {
+  "resolved": false
+ },
+ "ESM-2": {
+  "resolved": true,
+  "title": "Predicting Antimicrobial Peptides Using ESMFold-Predicted Structures and ESM-2-Based Amino Acid Features with Graph Deep Learning",
+  "year": 2024,
+  "cited_by": 80,
+  "doi": "https://doi.org/10.1021/acs.jcim.3c02061",
+  "authors": [
+   "Greneter Cordoves\u2010Delgado",
+   "C\u00e9sar R. Garc\u00eda\u2010Jacas"
+  ],
+  "institutions": [
+   "Centro de Investigaci\u00f3n Cient\u00edfica y de Educaci\u00f3n Superior de Ensenada",
+   "Secretar\u00eda de Ciencia, Humanidades, Tecnolog\u00eda e Innovaci\u00f3n"
+  ]
+ },
+ "ProGen2": {
+  "resolved": true,
+  "title": "ProGen2: Exploring the boundaries of protein language models",
+  "year": 2023,
+  "cited_by": 752,
+  "doi": "https://doi.org/10.1016/j.cels.2023.10.002",
+  "authors": [
+   "Erik Nijkamp",
+   "Jeffrey A. Ruffolo",
+   "Eli N. Weinstein",
+   "Nikhil Naik",
+   "Ali Madani"
+  ],
+  "institutions": [
+   "Columbia University",
+   "Johns Hopkins University",
+   "Salesforce (United States)"
+  ]
+ },
+ "ProtGPT2": {
+  "resolved": false
+ },
+ "DBAASP": {
+  "resolved": true,
+  "title": "DBAASP v3: database of antimicrobial/cytotoxic activity and structure of peptides as a resource for development of new therapeutics",
+  "year": 2020,
+  "cited_by": 854,
+  "doi": "https://doi.org/10.1093/nar/gkaa991",
+  "authors": [
+   "Malak Pirtskhalava",
+   "Anthony A Amstrong",
+   "Maia Grigolava",
+   "Mindia Chubinidze",
+   "Evgenia Alimbarashvili",
+   "Boris Vishnepolsky",
+   "Andrei E. Gabrielian",
+   "Alex Rosenthal",
+   "Darrell E. Hurt",
+   "Michael Tartakovsky"
+  ],
+  "institutions": [
+   "National Institute of Allergy and Infectious Diseases",
+   "National Institutes of Health"
+  ]
+ },
+ "GRAMPA": {
+  "resolved": false
+ },
+ "dbAMP": {
+  "resolved": true,
+  "title": "dbAMP 2.0: updated resource for antimicrobial peptides with an enhanced scanning method for genomic and proteomic data",
+  "year": 2021,
+  "cited_by": 204,
+  "doi": "https://doi.org/10.1093/nar/gkab1080",
+  "authors": [
+   "Jhih-Hua Jhong",
+   "Lantian Yao",
+   "Yuxuan Pang",
+   "Zhongyan Li",
+   "Chia\u2010Ru Chung",
+   "Rulan Wang",
+   "Shangfu Li",
+   "Wenshuo Li",
+   "Mengqi Luo",
+   "Renfei Ma",
+   "Yuqi Huang",
+   "Xiaoning Zhu",
+   "Jiahong Zhang",
+   "Hexiang Feng",
+   "Qifan Cheng"
+  ],
+  "institutions": [
+   "Chinese University of Hong Kong",
+   "Chinese University of Hong Kong, Shenzhen",
+   "National Central University",
+   "Taipei Medical University"
+  ]
+ },
+ "DRAMP": {
+  "resolved": true,
+  "title": "DRAMP 2.0, an updated data repository of antimicrobial peptides",
+  "year": 2019,
+  "cited_by": 423,
+  "doi": "https://doi.org/10.1038/s41597-019-0154-y",
+  "authors": [
+   "Xinyue Kang",
+   "Fanyi Dong",
+   "Cheng Shi",
+   "Shicai Liu",
+   "Jian Sun",
+   "Jiaxin Chen",
+   "Haiqi Li",
+   "Hanmei Xu",
+   "Xingzhen Lao",
+   "Heng Zheng"
+  ],
+  "institutions": [
+   "China Pharmaceutical University",
+   "Southeast University",
+   "State Key Laboratory of Digital Medical Engineering",
+   "Wenzhou Medical University"
+  ]
+ },
+ "APD3": {
+  "resolved": true,
+  "title": "APD3: the antimicrobial peptide database as a tool for research and education",
+  "year": 2015,
+  "cited_by": 2669,
+  "doi": "https://doi.org/10.1093/nar/gkv1278",
+  "authors": [
+   "Guangshun Wang",
+   "Xia Li",
+   "Zhe Wang"
+  ],
+  "institutions": [
+   "Nebraska Medical Center",
+   "University of Nebraska Medical Center"
+  ]
+ },
+ "AMPSphere": {
+  "resolved": true,
+  "title": "Unlocking the unexplored AMPSphere in marine rare species",
+  "year": 2026,
+  "cited_by": 3,
+  "doi": "https://doi.org/10.1186/s40168-025-02326-0",
+  "authors": [
+   "Shen Fan",
+   "Jie Lu",
+   "Han Cui",
+   "Wei Ding",
+   "Shunbo Li",
+   "Jin Sun",
+   "Yong\u2010Xin Li",
+   "Weipeng Zhang"
+  ],
+  "institutions": [
+   "Chongqing University",
+   "Ocean University of China",
+   "University of Hong Kong"
+  ]
+ },
+ "Peptipedia": {
+  "resolved": true,
+  "title": "Peptipedia v2.0: a peptide sequence database and user-friendly web platform. A major update",
+  "year": 2024,
+  "cited_by": 49,
+  "doi": "https://doi.org/10.1093/database/baae113",
+  "authors": [
+   "Gabriel Cabas-Mora",
+   "Anamaria Sanchez\u2013Daza",
+   "Nicole Soto-Garc\u00eda",
+   "Valentina Garrido",
+   "Diego \u00c1lvarez-Saravia",
+   "Marcelo A. Navarrete",
+   "Lindybeth Sarmiento Var\u00f3n",
+   "Julieta Sep\u00falveda-Y\u00e1\u00f1ez",
+   "Mehdi D. Davari",
+   "Fr\u00e9d\u00e9ric Cadet",
+   "\u00c1lvaro Olivera\u2010Nappa",
+   "Roberto Uribe-Paredes",
+   "David Medina-Ortiz"
+  ],
+  "institutions": [
+   "Centre for Biotechnology and Bioengineering",
+   "Leibniz Institute of Plant Biochemistry",
+   "Universidad de Chile",
+   "Universidad de Magallanes"
+  ]
+ },
+ "SATPdb": {
+  "resolved": true,
+  "title": "SATPdb: a database of structurally annotated therapeutic peptides",
+  "year": 2015,
+  "cited_by": 288,
+  "doi": "https://doi.org/10.1093/nar/gkv1114",
+  "authors": [
+   "Sandeep Singh",
+   "Kumardeep Chaudhary",
+   "Sandeep Kumar Dhanda",
+   "Sherry Bhalla",
+   "Salman Sadullah Usmani",
+   "Ankur Gautam",
+   "Abhishek Tuknait",
+   "Piyush Agrawal",
+   "Deepika Dayal Mathur",
+   "Gajendra P. S. Raghava"
+  ],
+  "institutions": [
+   "Council of Scientific and Industrial Research",
+   "Institute of Microbial Technology"
+  ]
+ },
+ "LLAMP": {
+  "resolved": false
+ },
+ "QMAP": {
+  "resolved": true,
+  "title": "QMAP: a benchmark for standardized evaluation of antimicrobial peptide MIC and hemolytic activity regression",
+  "year": 2026,
+  "cited_by": 14,
+  "doi": "https://doi.org/10.1038/s41598-026-56004-8",
+  "authors": [
+   "Anthony Lavertu",
+   "Jacques Corbeil",
+   "Pascal Germain"
+  ],
+  "institutions": [
+   "Mila - Quebec Artificial Intelligence Institute",
+   "Universit\u00e9 Laval"
+  ]
+ },
+ "CAMP": {
+  "resolved": true,
+  "title": "cAMP-DEPENDENT PROTEIN KINASE: FRAMEWORK FOR A DIVERSE FAMILY OF REGULATORY ENZYMES",
+  "year": 1990,
+  "cited_by": 1333,
+  "doi": "https://doi.org/10.1146/annurev.bi.59.070190.004543",
+  "authors": [
+   "Susan Serota Taylor",
+   "Joseph A. Buechler",
+   "Wes M. Yonemoto"
+  ],
+  "institutions": [
+   "University of California San Diego"
+  ]
+ },
+ "Deep-AMP": {
+  "resolved": true,
+  "title": "Deep-AmPEP30: Improve Short Antimicrobial Peptides Prediction with Deep Learning",
+  "year": 2020,
+  "cited_by": 327,
+  "doi": "https://doi.org/10.1016/j.omtn.2020.05.006",
+  "authors": [
+   "Jielu Yan",
+   "Pratiti Bhadra",
+   "Ang Li",
+   "Pooja Sethiya",
+   "Longguang Qin",
+   "Hio Kuan Tai",
+   "Koon Ho Wong",
+   "Shirley W. I. Siu"
+  ],
+  "institutions": [
+   "University of Macau"
+  ]
+ },
+ "tsAMP-CS": {
+  "resolved": false
+ }
+}

@@ -18,6 +18,7 @@ from amp_rerun.fasta_io import read_fasta_report
 from amp_rerun.figures import (
     PanelRecord,
     distribution_panels,
+    method_effects,
     redundancy_scatter,
     shift_heatmap,
 )
@@ -60,7 +61,11 @@ def main() -> None:
             )
         )
     distribution_panels(records, RESULTS / "fig2_distributions.png")
-    print("wrote fig1_shift_heatmap.png, fig2_distributions.png, fig3_redundancy.png")
+
+    tests_path = RESULTS / "hypothesis_tests.csv"
+    if tests_path.exists():
+        method_effects(pl.read_csv(tests_path), RESULTS / "fig4_method_effects.png")
+    print("wrote figures into", RESULTS)
 
 
 if __name__ == "__main__":

@@ -266,3 +266,56 @@ def redundancy_scatter(table: pl.DataFrame, path: str | pathlib.Path) -> None:
     ax.legend(handles=handles, frameon=False, loc="upper left", fontsize=6)
     fig.savefig(path, dpi=300, bbox_inches="tight")
     plt.close(fig)
+
+
+def method_effects(tests: pl.DataFrame, path: str | pathlib.Path) -> None:
+    """Effect size and interval for each declared comparison."""
+    use_style()
+    rb = tests["rank_biserial"].to_numpy()
+    lo = tests["ci_lo"].to_numpy()
+    hi = tests["ci_hi"].to_numpy()
+    kinds = tests["kind"].to_list()
+    short = {"similarity_excess_z": "redundancy excess", "delta_charge_per_residue": "charge shift"}
+    labels = [
+        f"{c}\n({a} vs {b})  \u2192  {short.get(o, o)}"
+        for c, o, a, b in zip(
+            tests["comparison"].to_list(),
+            tests["outcome"].to_list(),
+            tests["n_true"].to_list(),
+            tests["n_false"].to_list(),
+            strict=True,
+        )
+    ]
+    y = np.arange(len(rb))[::-1]
+    fig, ax = plt.subplots(figsize=(6.6, 3.8))
+    ax.axvline(0, color="0.35", lw=0.9)
+    for i, yy in enumerate(y):
+        exploratory = kinds[i] == "exploratory"
+        colour = ACCENT if exploratory else NEUTRAL
+        ax.plot([lo[i], hi[i]], [yy, yy], color=META_GREY, lw=1.2, zorder=1)
+        ax.plot(
+            [rb[i]],
+            [yy],
+            "o",
+            ms=6,
+            color=colour,
+            mfc=colour if exploratory else "white",
+            mec=colour,
+            mew=1.4,
+            zorder=3,
+        )
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels)
+    ax.set_xlim(-1, 1)
+    ax.set_xlabel("Rank-biserial correlation (95% bootstrap CI)")
+    ax.set_title(
+        "No pre-specified hypothesis separates the submissions;\n"
+        "the one suggestive signal is exploratory",
+        loc="left",
+    )
+    ax.plot([], [], "o", ms=6, mfc="white", mec=NEUTRAL, mew=1.4, label="pre-specified")
+    ax.plot([], [], "o", ms=6, color=ACCENT, label="exploratory")
+    ax.legend(frameon=False, loc="lower right", fontsize=6)
+    ax.tick_params(axis="y", length=0)
+    fig.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(fig)

@@ -157,6 +157,64 @@ are referenced, never copied here.
 - **Cliff's delta threshold** of 0.33 follows Romano et al. (2006) for a medium
   effect. It is declared before the analysis, not chosen from the results.
 
+## Method and literature overlay
+
+Each submission was described from its own repository text and code — generator
+family, what the ranking score is, which named predictors it calls, whether the
+top-100 selection enforces diversity — and the named tools were looked up in
+OpenAlex. The descriptors live in `data/method_features.json` and the matched
+works in `data/literature.json`.
+
+**Matching named tools to papers is where this nearly went wrong.** A relevance
+search on a short acronym returns topically plausible nonsense: `QMAP` matched a
+cosmic-microwave-background paper, `CAMP` matched a mouse memory study, `APEX` a
+plant bZIP protein. The resolver therefore keeps a work only when the tool name
+appears in the matched title *and* the work is about peptides, which resolves
+17 of 25 tools and leaves the rest explicitly unresolved rather than wrong.
+
+### What the overlay shows
+
+![Effect sizes for each declared comparison](results/fig4_method_effects.png)
+
+Three comparisons were declared before the join was inspected; none of them
+separates the submissions.
+
+- **A declared diversity step makes no difference.** 14 of 20 submissions
+  implement clustering, similarity capping or per-cluster quotas when choosing
+  the top-100. Their redundancy excess is indistinguishable from the rest:
+  rank-biserial -0.02, 95% CI [-0.67, +0.62],
+  p = 0.97. Median excess is +13.0 SD with a diversity step
+  against +11.5 SD without. The mechanisms are present and they do not work.
+- **Ranking with a published oracle does not explain the charge shift**
+  (rank-biserial +0.19 [-0.33, +0.70], q = 0.74).
+- **Nor does an explicit charge rule**, and the point estimate runs the other way:
+  submissions that reason about charge explicitly shift *less*
+  (-0.21 [-0.76, +0.38], q = 0.74),
+  median +0.31 against +0.70.
+
+One exploratory comparison is suggestive and is reported as exploratory, not as
+a result: the 9 submissions that rank with APEX have a median charge shift of
++0.70 against +0.18 for the rest
+(+0.52 [+0.03, +0.92], p = 0.058).
+
+### A structural observation
+
+APEX is the deep-learning activity model of the de la Fuente-Nunez laboratory,
+which co-organises the challenge. Its published use — generate 50,000 candidate
+sequences, filter and rank them with APEX, synthesise the top ones — is the same
+shape as the challenge's own submission format. Close to half the submissions
+analysed here rank with it. That is not misconduct and not a finding about
+anyone's intent; it is a property of the dataset that any analysis of these
+submissions has to carry, because the entrants' selection step and the
+organisers' prior work are not statistically independent.
+
+### Power
+
+With 20 submissions these comparisons detect only large effects. A null here
+means "not separated at this size", not "no difference". The interesting null is
+the first one, because the mechanism it tests is explicitly implemented and
+still leaves no trace.
+
 ## Development
 
 Lint, formatting and type checks are strict and enforced in CI:

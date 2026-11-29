@@ -1,0 +1,684 @@
+[
+ {
+  "generator_family": "protein_language_model",
+  "generator_named_models": [
+   "ESM-C 300M (esmc-300m-2024-12)"
+  ],
+  "ranking_oracle_named": [
+   "APEX",
+   "HemoPI2"
+  ],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "diversity"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": false,
+  "training_data_named": [
+   "DBAASP",
+   "DRAMP",
+   "dbAMP",
+   "APD"
+  ],
+  "cited_works": [],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "227BaronChen/ampsequill-amp-challenge-2027"
+ },
+ {
+  "generator_family": "protein_language_model",
+  "generator_named_models": [
+   "PLUM"
+  ],
+  "ranking_oracle_named": [
+   "APEX",
+   "Deep-AMP",
+   "HemoPI2",
+   "tsAMP-CS",
+   "LLAMP"
+  ],
+  "ranker_is_self_trained": false,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "physicochemical_rules",
+   "stability",
+   "novelty"
+  ],
+  "explicit_diversity_step": false,
+  "uses_charge_rule": true,
+  "training_data_named": [],
+  "cited_works": [
+   "PLUM: https://github.com/priyamayur/PLUM",
+   "APEX: https://github.com/Yimeng-Zeng/APEXGo/tree/main/optimization/apex_oracle",
+   "Deep-AMP: https://github.com/szczurek-lab/BattleAMP-deep-amp",
+   "HemoPI2 1.3: https://pypi.org/project/hemopi2/1.3/",
+   "tsAMP-CS: https://github.com/YangLab-BUPT/tsAMP",
+   "ESM-1v: https://github.com/facebookresearch/esm",
+   "LLAMP: https://github.com/GIST-CSBL/LLAMP",
+   "Peptide-tuned ESM-2: https://huggingface.co/Daehun/peptide_tuned_ESM-2",
+   "Official antibacterial reference: https://github.com/szczurek-lab/amp-challenge-2027/blob/main/data/antibacterial.fasta",
+   "Biopython",
+   "seqme"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "whippeddev/amp-challenge-2027"
+ },
+ {
+  "generator_family": "protein_language_model",
+  "generator_named_models": [
+   "AmpGPT2"
+  ],
+  "ranking_oracle_named": [
+   "APEX",
+   "APEX-pathogen"
+  ],
+  "ranker_is_self_trained": false,
+  "ranking_objectives": [
+   "predicted_activity",
+   "novelty",
+   "diversity"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": false,
+  "training_data_named": [
+   "COMPASS"
+  ],
+  "cited_works": [
+   "https://doi.org/10.1038/s44259-026-00218-3",
+   "APEX-pathogen (Nat. Microbiol. 2025, https://www.nature.com/articles/s41564-025-02061-0)"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "seclemens/AmpGPT2-AMP-Challenge-2027-Submission-test"
+ },
+ {
+  "generator_family": "transformer_from_scratch",
+  "generator_named_models": [],
+  "ranking_oracle_named": [
+   "APEX-pathogen"
+  ],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "physicochemical_rules",
+   "diversity",
+   "stability"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "DRAMP",
+   "GRAMPA",
+   "HemoPI2",
+   "DBAASP",
+   "UniProt",
+   "MarLys",
+   "AMPSphere",
+   "ESCAPE"
+  ],
+  "cited_works": [
+   "seqme: a Python library for evaluating biological sequence design",
+   "OmegAMP: Targeted AMP Discovery through Biologically Informed Generation",
+   "Discovering highly potent antimicrobial peptides with deep generative model HydrAMP",
+   "Synergistic Benefits of Joint Molecule Generation and Property Prediction (Hyformer)",
+   "Generative latent diffusion language modeling yields anti-infective synthetic peptides (AMP-Diffusion)",
+   "BATTLE-AMP: Benchmarking Antimicrobial Peptide Predictors",
+   "Benchmarks in antimicrobial peptide prediction are biased due to the selection of negative data",
+   "AMPBench-MT",
+   "Coarse composition suffices: tabular in-context learning for multi-activity AMP profiling",
+   "PathoMIC",
+   "A Standardized Benchmark for Multilabel AMP Classification (ESCAPE)",
+   "PepBenchmark",
+   "Amino acid composition drives aggregation during peptide synthesis",
+   "QMAP",
+   "HAPPENN",
+   "HemoPI2",
+   "AmpLyze",
+   "ToxinPred 3.0"
+  ],
+  "team_or_lab": "nahatav",
+  "evidence_quality": "detailed",
+  "repo": "nahatav/amp-challenge-2027"
+ },
+ {
+  "generator_family": "rnn_lstm",
+  "generator_named_models": [],
+  "ranking_oracle_named": [
+   "amPEPpy"
+  ],
+  "ranker_is_self_trained": false,
+  "ranking_objectives": [
+   "predicted_activity",
+   "diversity",
+   "physicochemical_rules",
+   "novelty"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "MarLys"
+  ],
+  "cited_works": [
+   "amPEPpy (https://github.com/szczurek-lab/seqme-amPEPpy)"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "reeshabh-rk/amp-challenge-2027"
+ },
+ {
+  "generator_family": "vae",
+  "generator_named_models": [],
+  "ranking_oracle_named": [
+   "APEX",
+   "APEX-pathogen"
+  ],
+  "ranker_is_self_trained": false,
+  "ranking_objectives": [
+   "predicted_activity"
+  ],
+  "explicit_diversity_step": false,
+  "uses_charge_rule": false,
+  "training_data_named": [
+   "DRAMP 3.0",
+   "APD3",
+   "DBAASP"
+  ],
+  "cited_works": [
+   "APEX-pathogen (Wan / de la Fuente lab), Nat. Microbiol. 2025",
+   "Torres et al., Generative latent diffusion language modeling yields anti-infective synthetic peptides, Cell Biomaterials 1, 100183 (2025)",
+   "AMP Challenge 2027 template (szczurek-lab/amp-challenge-2027)",
+   "seqme (szczurek-lab/seqme)"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "BeeMaxim/amp-challenge-solution"
+ },
+ {
+  "generator_family": "transformer_from_scratch",
+  "generator_named_models": [],
+  "ranking_oracle_named": [],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "novelty",
+   "diversity",
+   "physicochemical_rules"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "MarLys AMP database (MLAMP_db)",
+   "AMPDB",
+   "dbAMP",
+   "DRAMP",
+   "CAMP",
+   "DBAASP",
+   "SATPdb",
+   "APD",
+   "CyBase",
+   "InverPep",
+   "DADP",
+   "CancerPPD",
+   "BaAMPs",
+   "ParaPep",
+   "AMPSphere"
+  ],
+  "cited_works": [
+   "OmegAMP",
+   "seqme"
+  ],
+  "team_or_lab": "IIT Delhi (Laksh Goel, Arnav Raj, Vijay Balaji)",
+  "evidence_quality": "detailed",
+  "repo": "lakshgoel5/amp_challenge"
+ },
+ {
+  "generator_family": "transformer_from_scratch",
+  "generator_named_models": [],
+  "ranking_oracle_named": [],
+  "ranker_is_self_trained": false,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "physicochemical_rules",
+   "diversity",
+   "novelty"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "GRAMPA",
+   "DBAASP",
+   "DRAMP",
+   "YADAMP",
+   "APD",
+   "DADP",
+   "Hemolytik"
+  ],
+  "cited_works": [
+   "Chen et al. 2007, Antimicrob Agents Chemother 51:1398-1406"
+  ],
+  "team_or_lab": "Braxton Mensah, Indiana University Bloomington",
+  "evidence_quality": "detailed",
+  "repo": "braxtonmensah/amp-challenge-2027-entry-lm"
+ },
+ {
+  "generator_family": "rule_based_or_random",
+  "generator_named_models": [],
+  "ranking_oracle_named": [],
+  "ranker_is_self_trained": false,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "physicochemical_rules",
+   "diversity",
+   "novelty"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "GRAMPA",
+   "DBAASP",
+   "DRAMP",
+   "YADAMP",
+   "APD",
+   "DADP",
+   "Hemolytik",
+   "UniProt"
+  ],
+  "cited_works": [
+   "Chen et al. 2007, Antimicrob Agents Chemother 51:1398-1406"
+  ],
+  "team_or_lab": "Braxton Mensah, Indiana University Bloomington",
+  "evidence_quality": "detailed",
+  "repo": "braxtonmensah/amp-challenge-2027-entry"
+ },
+ {
+  "generator_family": "diffusion",
+  "generator_named_models": [
+   "OmegAMP",
+   "HydrAMP"
+  ],
+  "ranking_oracle_named": [],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "novelty",
+   "diversity",
+   "physicochemical_rules",
+   "stability"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "DBAASP",
+   "DRAMP",
+   "dbAMP",
+   "APD/APD6",
+   "GRAMPA",
+   "AMP Scanner",
+   "Peptipedia",
+   "UniProt"
+  ],
+  "cited_works": [
+   "OmegAMP public repository",
+   "HydrAMP AMP Challenge starter",
+   "ESM protein language models",
+   "ARCADIAMP public repository",
+   "MMseqs2"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "Fethian/amp-challenge-2027-full-track"
+ },
+ {
+  "generator_family": "diffusion",
+  "generator_named_models": [
+   "Flow Matching (Meta flow-matching library)"
+  ],
+  "ranking_oracle_named": [
+   "APEX",
+   "APEX-pathogen"
+  ],
+  "ranker_is_self_trained": false,
+  "ranking_objectives": [
+   "predicted_activity"
+  ],
+  "explicit_diversity_step": false,
+  "uses_charge_rule": false,
+  "training_data_named": [
+   "DBAASP"
+  ],
+  "cited_works": [],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "XiaoqiongXia/amp-challenge-2027-ApexMO"
+ },
+ {
+  "generator_family": "hybrid",
+  "generator_named_models": [
+   "Quantum Circuit Born Machine (QCBM)",
+   "WaveNet decoder",
+   "QuantumVQVAE",
+   "ESMC-300M"
+  ],
+  "ranking_oracle_named": [],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "physicochemical_rules",
+   "stability",
+   "structure",
+   "novelty",
+   "diversity"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "DBAASP",
+   "DRAMP",
+   "APD3"
+  ],
+  "cited_works": [
+   "Liu & Wang 2018",
+   "Benedetti et al. 2019",
+   "ProtWave-VAE (PMC10911954, 2024)",
+   "Vaswani 2017",
+   "Hubara et al. 2016",
+   "arXiv:1706.02262"
+  ],
+  "team_or_lab": "Francos Group",
+  "evidence_quality": "detailed",
+  "repo": "Ragnk95/amp-challenge-2027_Francos_Group"
+ },
+ {
+  "generator_family": "vae",
+  "generator_named_models": [
+   "HydrAMP"
+  ],
+  "ranking_oracle_named": [
+   "APEX",
+   "HemoPI2"
+  ],
+  "ranker_is_self_trained": false,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "physicochemical_rules",
+   "novelty",
+   "stability",
+   "diversity"
+  ],
+  "explicit_diversity_step": false,
+  "uses_charge_rule": false,
+  "training_data_named": [
+   "APD6",
+   "DBAASP",
+   "dbAMP3"
+  ],
+  "cited_works": [
+   "HydrAMP",
+   "APEX",
+   "HemoPI2",
+   "ESM-2",
+   "PepSySco",
+   "APD6",
+   "DBAASP",
+   "dbAMP3",
+   "AMP Challenge (Kaggle)"
+  ],
+  "team_or_lab": "PersiPep team, CBB, University of Tehran",
+  "evidence_quality": "detailed",
+  "repo": "CBB-University-of-Tehran/PersiPep-AMP-Challenge-2027"
+ },
+ {
+  "generator_family": "protein_language_model",
+  "generator_named_models": [
+   "ESM-C 300M (EvolutionaryScale/esmc-300m-2024-12)"
+  ],
+  "ranking_oracle_named": [
+   "AMPredictor"
+  ],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "novelty",
+   "diversity",
+   "physicochemical_rules"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "DBAASP",
+   "GRAMPA",
+   "AMPSphere",
+   "UniProt",
+   "ToxProt",
+   "MarLys",
+   "OmegAMP",
+   "DRAMP",
+   "NeuroPep",
+   "ConoServer",
+   "SmProt",
+   "CPPsite 2.0"
+  ],
+  "cited_works": [
+   "EvolutionaryScale ESM-C (2024)",
+   "Lin et al. (2023) ESM-2",
+   "Santos-J\u00fanior et al. (2022) AMPSphere",
+   "Pirtskhalava et al. (2021) DBAASP",
+   "Witten and Witten (2019) GRAMPA",
+   "Kang et al. (2019) DRAMP",
+   "Soares et al. OmegAMP"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "eamag/esmc-flow-amp"
+ },
+ {
+  "generator_family": "rule_based_or_random",
+  "generator_named_models": [],
+  "ranking_oracle_named": [
+   "amPEPpy",
+   "AMPredictor",
+   "AMPlify"
+  ],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "novelty",
+   "diversity",
+   "physicochemical_rules",
+   "stability"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "DBAASP",
+   "QMAP",
+   "UniProt",
+   "MarLys-AMP"
+  ],
+  "cited_works": [
+   "Ruihan Dong, Rongrong Liu, Ziyu Liu, Yangang Liu, et al. \"Exploring the repository of de novo-designed bifunctional antimicrobial peptides through deep learning.\" eLife 13:RP97330 (2025)",
+   "Jielu Yan, Bob Zhang, Mingliang Zhou, Francois-Xavier Campbell-Valois, Shirley W.I. Siu. \"A deep learning method for predicting the minimum inhibitory concentration of antimicrobial peptides against Escherichia coli using Multi-Branch-CNN and Attention.\" mSystems 8(4):e00345-23 (2023)",
+   "Amir Pandi, David Adam, Amir Zare, Van Tuan Trinh, Stefan L. Schaefer, et al. \"Cell-free biosynthesis combined with deep learning accelerates de novo-development of antimicrobial peptides.\" Nature Communications 14(1):7197 (2023)"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "Rebell-Leader/AMP-Challenge"
+ },
+ {
+  "generator_family": "transformer_from_scratch",
+  "generator_named_models": [
+   "ProtGPT3-1.3B",
+   "AI4PD/ProtGPT3-1.3B",
+   "ESM2 (facebook/esm2_t6_8M_UR50D)"
+  ],
+  "ranking_oracle_named": [],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [],
+  "cited_works": [
+   "Lacoste et al. (2019) arXiv:1910.09700"
+  ],
+  "team_or_lab": "ai-chem",
+  "evidence_quality": "detailed",
+  "repo": "ai-chem/AMP_competition"
+ },
+ {
+  "generator_family": "hybrid",
+  "generator_named_models": [
+   "ESM-2 (facebook/esm2_t30_150M_UR50D)"
+  ],
+  "ranking_oracle_named": [
+   "APEX-pathogen",
+   "AMPredictor"
+  ],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "novelty",
+   "diversity",
+   "physicochemical_rules",
+   "solubility"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "UniParc",
+   "AMPSphere",
+   "MarLys",
+   "GRAMPA",
+   "AMP Scanner v2 / Veltri",
+   "UniProt",
+   "HemoPI2",
+   "AMP Challenge reference set (antibacterial.fasta)"
+  ],
+  "cited_works": [
+   "AMPredictor (Dong et al., eLife 2025, doi:10.7554/eLife.97330)",
+   "MarLys AMP database (doi:10.17632/w4hb5grjwb.3)",
+   "GRAMPA (Witten & Witten)",
+   "APEX-pathogen (Wan/de la Fuente)",
+   "HydrAMP",
+   "AMP-Diffusion"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "unnir/amp-novelty"
+ },
+ {
+  "generator_family": "diffusion",
+  "generator_named_models": [
+   "ESM-2"
+  ],
+  "ranking_oracle_named": [],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "novelty",
+   "structure"
+  ],
+  "explicit_diversity_step": false,
+  "uses_charge_rule": false,
+  "training_data_named": [
+   "DADP",
+   "DBAASP",
+   "dbAMP3",
+   "APD3",
+   "DRAMP",
+   "UniProtKB/Swiss-Prot"
+  ],
+  "cited_works": [],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "jieluyan/Diff-AmPEP50"
+ },
+ {
+  "generator_family": "hybrid",
+  "generator_named_models": [
+   "ProGen2",
+   "ProGen2-small",
+   "HydrAMP",
+   "AMP-Diffusion",
+   "ESM-2"
+  ],
+  "ranking_oracle_named": [
+   "APEX"
+  ],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "novelty",
+   "diversity",
+   "physicochemical_rules"
+  ],
+  "explicit_diversity_step": true,
+  "uses_charge_rule": true,
+  "training_data_named": [
+   "DBAASP",
+   "DRAMP",
+   "dbAMP",
+   "UniProt",
+   "AMPlify"
+  ],
+  "cited_works": [
+   "Torres et al., Cell Biomaterials 2025",
+   "Chen et al., bioRxiv 2023",
+   "Szymczak et al. 2023",
+   "Zenodo record 7320306",
+   "https://doi.org/10.1186/s13104-023-06279-1"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "RishyanthReddy/amp-challenge-public"
+ },
+ {
+  "generator_family": "protein_language_model",
+  "generator_named_models": [
+   "facebook/esm2_t36_3B_UR50D"
+  ],
+  "ranking_oracle_named": [],
+  "ranker_is_self_trained": true,
+  "ranking_objectives": [
+   "predicted_activity",
+   "hemolysis_or_toxicity",
+   "novelty"
+  ],
+  "explicit_diversity_step": false,
+  "uses_charge_rule": false,
+  "training_data_named": [
+   "DBAASP",
+   "AMPDB",
+   "APD",
+   "BaAMPs",
+   "CAMP",
+   "CancerPPD",
+   "DRAMP",
+   "InverPep",
+   "SATPdb",
+   "dbAMP",
+   "DADP",
+   "ParaPep"
+  ],
+  "cited_works": [
+   "QMAP benchmark, Naamati et al. 2026"
+  ],
+  "team_or_lab": "",
+  "evidence_quality": "detailed",
+  "repo": "Ascaris-Equi/ampres"
+ }
+]
