@@ -178,5 +178,32 @@
   "top_path": "checkpoint/top.fasta",
   "library_file": "data/raw/Ascaris-Equi__ampres.library.fasta",
   "top_file": "data/raw/Ascaris-Equi__ampres.top.fasta"
+ },
+ {
+  "repo": "dumEinstein/amp-challenge-submission",
+  "license": "MIT",
+  "commit": "f2d72337bbfd3d5e15d6839d2157905e61815edc",
+  "library_path": "library_50k.fasta",
+  "top_path": "top100.fasta",
+  "library_file": "data/raw/dumEinstein__amp-challenge-submission.library.fasta",
+  "top_file": "data/raw/dumEinstein__amp-challenge-submission.top.fasta"
+ },
+ {
+  "repo": "matevz-kovacic/amp-challenge-full-tier",
+  "license": "MIT",
+  "commit": "4b64aa8b5d3957dcab25cc666254d0ac208318a1",
+  "library_path": "generate/library.fasta",
+  "top_path": "generate/top.fasta",
+  "library_file": "data/raw/matevz-kovacic__amp-challenge-full-tier.library.fasta",
+  "top_file": "data/raw/matevz-kovacic__amp-challenge-full-tier.top.fasta"
+ },
+ {
+  "repo": "Qingquan173/qiushi-amp-challenge",
+  "license": "NOASSERTION",
+  "commit": "25e1388dcf1fad3d774420e2b556249848894157",
+  "library_path": "submission/library.fasta",
+  "top_path": "submission/top.fasta",
+  "library_file": "data/raw/Qingquan173__qiushi-amp-challenge.library.fasta",
+  "top_file": "data/raw/Qingquan173__qiushi-amp-challenge.top.fasta"
  }
 ]

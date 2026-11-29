@@ -8,11 +8,10 @@ import matplotlib.lines
 import matplotlib.patches
 import matplotlib.pyplot as plt
 import numpy as np
+import polars as pl
 
 if TYPE_CHECKING:
     import pathlib
-
-    import polars as pl
 
 from .diagnostics import DELTA_MEDIUM
 from .properties import DESCRIPTORS
@@ -317,5 +316,42 @@ def method_effects(tests: pl.DataFrame, path: str | pathlib.Path) -> None:
     ax.plot([], [], "o", ms=6, color=ACCENT, label="exploratory")
     ax.legend(frameon=False, loc="lower right", fontsize=6)
     ax.tick_params(axis="y", length=0)
+    fig.savefig(path, dpi=300, bbox_inches="tight")
+    plt.close(fig)
+
+
+def reference_pull(joined: pl.DataFrame, tests: pl.DataFrame, path: str | pathlib.Path) -> None:
+    """Movement toward the reference set against redundancy of the top list."""
+    use_style()
+    row = tests.filter(pl.col("x") == "shift_median").row(0, named=True)
+    x = joined["shift_median"].to_numpy()
+    y = joined["similarity_excess_z"].to_numpy()
+    names = _labels(joined["repo"].to_list())
+    fig, ax = plt.subplots(figsize=(5.8, 4.4))
+    ax.axvline(0, color="0.6", lw=0.8, ls=":")
+    ax.scatter(x, y, s=34, color=ACCENT, zorder=3)
+    order = np.argsort(x)
+    for i in [*order[:2].tolist(), *order[-3:].tolist(), int(np.argmax(y))]:
+        ax.annotate(
+            names[i],
+            (x[i], y[i]),
+            textcoords="offset points",
+            xytext=(6, 3),
+            fontsize=6,
+            color="0.25",
+        )
+    ax.set_xlabel(
+        "Top-100 moves toward known AMPs\n"
+        "(median max-similarity to reference, minus library baseline)"
+    )
+    ax.set_ylabel("Redundancy of top-100\n(SD above library baseline)")
+    ax.set_title(
+        "Top lists that chase resemblance to known AMPs\n"
+        f"are the ones that collapse in diversity "
+        f"(Spearman $\\rho$ = {row['spearman_rho']:+.2f}, "
+        f"95% CI [{row['ci_lo']:+.2f}, {row['ci_hi']:+.2f}])",
+        loc="left",
+    )
+    ax.margins(0.08)
     fig.savefig(path, dpi=300, bbox_inches="tight")
     plt.close(fig)

@@ -1,6 +1,7 @@
+writeups/
 data/raw/
-data/aichem/
+data/text/
+data/writeups/
 __pycache__/
 *.pyc
 .venv/
-.ipynb_checkpoints/

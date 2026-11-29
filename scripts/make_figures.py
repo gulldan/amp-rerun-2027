@@ -20,6 +20,7 @@ from amp_rerun.figures import (
     distribution_panels,
     method_effects,
     redundancy_scatter,
+    reference_pull,
     shift_heatmap,
 )
 from amp_rerun.harvest import fetch_pair
@@ -61,6 +62,14 @@ def main() -> None:
             )
         )
     distribution_panels(records, RESULTS / "fig2_distributions.png")
+
+    reference_path = RESULTS / "reference_similarity.csv"
+    threshold_path = RESULTS / "threshold_tests.csv"
+    if reference_path.exists() and threshold_path.exists():
+        joined = pl.read_csv(RESULTS / "phase0_with_method.csv").join(
+            pl.read_csv(reference_path), on="repo", how="inner"
+        )
+        reference_pull(joined, pl.read_csv(threshold_path), RESULTS / "fig5_reference_pull.png")
 
     tests_path = RESULTS / "hypothesis_tests.csv"
     if tests_path.exists():

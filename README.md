@@ -9,97 +9,197 @@ Independent re-evaluation of public AMP Challenge 2027 submissions.
 
 The challenge asked entrants to generate a library of 50,000 antimicrobial
 peptides and to rank a top-100 from it. Entrants had to publish a reproducible
-repository, so the submissions form something unusual: a set of independent
-generative models with a common interface, a common output format, and
-wet-lab measurements of the top candidates arriving in 2027.
+repository, so the submissions form something unusual: independent generative
+models with a common interface, a common output format, and wet-lab
+measurements of the top candidates arriving in 2027.
 
 This repository asks what those submissions have in common — starting with the
 step that is easiest to get wrong and hardest to see, the selection of 100
 candidates out of 50,000.
 
-## Phase 0 result
+## The cohort, and how it was assembled
 
-**What ranking does to a library.** For each submission the eight descriptors
-below are computed on both the full library and the ranked top-100, and the
-difference is summarised as Cliff's delta — a non-parametric effect size that
-needs no distributional assumption and tolerates the 500:1 group-size ratio.
+Searching GitHub for the challenge phrase finds 43 repositories carrying both
+`generate.py` and `uv.lock`. Three of those belong to the organisers (the
+submission template and two starter kits), leaving **40 entrant repositories**; two of
+them, `ashi198/silo-amp-design` and `grimmlab/silo-amp-design`, are the same
+project under two accounts, sharing 90% of their blobs.
 
-Across 20 submissions that ship both files:
+That search is not a census. Cross-checking against the competition's writeups
+turned up ten further submission repositories that never use the phrase, three
+of which ship the files needed here. The search criterion was also too strict:
+requiring both `generate.py` and `uv.lock` excludes real submissions that have
+only one. **Treat the corpus as a convenience sample, not the field.**
+
+**23 submissions** commit both a 50,000-sequence library and a ranked top-100 and are
+analysed below (18 MIT, 3 BSD-3-Clause, 2 without a usable licence statement).
+All 23 top lists are subsets of the library committed beside them, and every
+library holds 50,000 unique sequences.
+
+A repository may commit a run other than the one it submitted. One submission
+retains three runs whose libraries differ measurably while their top lists
+barely do, so results below describe the committed artefacts at the pinned
+commit, not necessarily the submitted ones.
+
+## What ranking does to a library
+
+Eight descriptors are computed on the full library and on the ranked top-100,
+and the difference is summarised as Cliff's delta — a non-parametric effect
+size that needs no distributional assumption and tolerates the 500:1
+group-size ratio.
 
 - **Ranking pushes towards cationic peptides, but not everywhere.** Median
-  Cliff's delta for charge per residue is **+0.311**, positive in
-  **17 of 20** submissions (sign test p = 0.0026). A medium
-  or larger effect (|delta| >= 0.33) appears in **9 of 20** —
-  all 9 in the direction of more charge, **none** in the direction
-  of less. The range runs from -0.288 to +0.908.
+  Cliff's delta for charge per residue is **+0.268**, positive in **17 of 23**
+  submissions (sign test p = 0.035). A medium or larger effect appears in
+  10 of 23, 9 of them towards more charge.
 - **Loss of diversity is the stronger and more general effect.** Mean pairwise
-  Levenshtein ratio inside the top-100 is **0.378** against
-  **0.293** for size-matched random draws from the same library —
-  a median excess of **13 standard deviations**, exceeding 3 SD in
-  **17 of 20** submissions.
-- Net charge is the most frequently shifted descriptor (12 of 20),
-  followed by hydrophobic fraction (11). In 3 submissions no
-  descriptor shifts at all.
+  Levenshtein ratio inside the top-100 is **0.381** against **0.296** for
+  size-matched random draws from the same library — a median excess of
+  **12 standard deviations**. All 23 top lists are more redundant than their
+  own library; 19 exceed three standard deviations.
+- Net charge and hydrophobic fraction are the most frequently shifted
+  descriptors (13 and 13 of 23). In 3 submissions no descriptor shifts at all.
 
 ![Cliff's delta for every descriptor and submission](results/fig1_shift_heatmap.png)
 
-*Selection pulls on several properties at once, and not always in the same
-direction. `jieluyan` raises charge per residue by delta = +0.91 while lowering
-length (-0.70) and GRAVY (-0.76): the ranker took short, highly charged, less
-hydrophobic sequences. `Rebell-Leader` does the opposite on length (+0.87) with
-no charge-density shift.*
+Selection pulls on several properties at once and not always in the same
+direction: one submission raises charge per residue while lowering length and
+GRAVY, another does the opposite on length with no charge-density shift.
 
-![Library and top-100 distributions for four submissions](results/fig2_distributions.png)
-
-*What the effect size means in the raw data, for four submissions spanning the
-range.*
+![Library and top-100 distributions](results/fig2_distributions.png)
 
 ![Top-100 self-similarity against library baseline](results/fig3_redundancy.png)
 
-*The redundancy result in its natural units. Horizontal bars are the standard
-deviation over 20 size-matched random draws from each library.*
+**Interpretation, and its limits.** High net charge genuinely is associated with
+antimicrobial activity, so a shift towards it is not by itself an error. What
+makes it checkable is that the wet-lab phase measures MIC and HC50 on a random
+25 of each qualifying team's top-100 — roughly 500 peptides under one protocol.
 
-**Interpretation, and its limits.** A ranker that concentrates its top list on
-short, highly charged, mutually similar sequences is behaving the way a
-cationicity-driven score would behave whether or not it has learned anything
-else. That is a hypothesis about the rankers, not a verdict on them: high net
-charge genuinely is associated with antimicrobial activity, so a shift towards
-it is not by itself an error. What makes it checkable is that the wet-lab phase
-of the challenge measures MIC and HC50 on a random 25 of each qualifying team's
-top-100 — roughly 500 peptides under one protocol. At that point the question
-becomes empirical.
-
-**What this does not yet measure.** The per-sequence ranking scores are not
-read here, only the sequences, so the degeneracy of a ranker with respect to
-length and charge cannot be quantified from this phase alone. Nor is
-hemolysis-side saturation assessed. Both need the submissions to be executed,
-which is phase 1.
+**What this does not measure.** The per-sequence ranking scores are not read
+here, only the sequences, so the degeneracy of a ranker with respect to length
+and charge cannot be quantified from this phase. That needs the submissions to
+be executed, which is phase 1.
 
 ## Relation to the official evaluation
 
 The organisers screen the full 50,000-sequence libraries with seqme for
-diversity, novelty and physicochemical properties, and check novelty against
-DBAASP, dbAMP and APD. That screening characterises each library. It does not
-characterise the step between the library and the top-100, which is where a
-ranking policy acts and where the numbers above are measured.
+diversity, novelty and physicochemical properties. That characterises each
+library. It does not characterise the step between the library and the top-100,
+which is where a ranking policy acts and where the numbers above are measured.
 
 seqme's `Diversity` is the mean normalised pairwise Levenshtein distance within
-one set of sequences — the same quantity the redundancy column reports, but
-applied to a single set. What this repository adds is the paired form: the top
-list against a size-matched random draw from the library that produced it, so
-the comparison is not confounded by set size.
+one set — the same quantity as the redundancy column, applied to a single set.
+What this repository adds is the paired form: the top list against a
+size-matched random draw from the library that produced it.
+
+## Does the 80% identity cap explain the redundancy?
+
+The rules cap every top-100 candidate at 80% Levenshtein ratio against the
+reference set of known antibacterial peptides, and a candidate over the cap is
+replaced by the next valid one. That is an alternative explanation for redundant
+top lists: strike out whatever looks like a known AMP, promote the next
+candidate, and the promoted one is often a near relative of the one above it.
+
+Measured against the reference set (23 submissions, 39,448 reference peptides):
+
+- **Pressure against the cap does not explain redundancy.** The share of a top
+  list in the 0.70-0.80 band ranges from 0.00 to 0.80 and tracks redundancy only
+  weakly (Spearman +0.30, 95% CI [-0.09, +0.59], q = 0.22).
+- **What tracks redundancy is the direction of travel.** Submissions whose
+  top-100 sits closer to known AMPs than their own library does are the ones
+  whose top-100 is most redundant: Spearman +0.62,
+  95% CI [+0.24, +0.82], q = 0.006 over four correlations.
+
+![Movement toward the reference set against redundancy](results/fig5_reference_pull.png)
+
+So the cap is not the mechanism. If it were, redundancy would rise as top lists
+are pushed *away* from the reference; instead it rises as they are pulled
+*toward* it. These four correlations were formulated after the first result was
+in hand and are exploratory.
+
+## Compliance with the identity cap
+
+Under the metric the rules name — Levenshtein ratio against the reference set —
+**22 of 23 submissions comply**, with no candidate over the cap. One submission has
+88 of its 100 candidates above it, at a median of 0.92.
+
+That submission is unusually well documented, which is the only reason the cause
+is visible. It defines identity as the longest common contiguous substring
+divided by the length of the shorter sequence, screens with a prefilter that
+only compares references within a factor of two in length, and reports a maximum
+identity of 0.800. Both numbers reproduce exactly here. Two things follow:
+
+1. The definition is not the one the rules specify. Under the Levenshtein ratio
+   the same list has a median of 0.92 and a maximum of 0.97.
+2. The prefilter is unsound on its own terms. Its stated justification is that
+   pairs outside the length band cannot reach 80% identity under that
+   definition, but a short reference fully contained in a longer candidate
+   reaches 1.0 — removing the band raises the maximum from 0.800 to 1.000 and
+   puts 10 candidates over the cap by the submission's own measure.
+
+This is a documented methodological substitution, not misconduct, and the
+authors themselves write that the organisers' screen remains authoritative. It
+is reported here because it is checkable and because the same substitution would
+be invisible in a submission that documented less.
+
+## What the writeups add
+
+The competition's 56 public writeups were read alongside the repositories.
+
+- 49 of 56 mention the identity screen; **35 state the Levenshtein ratio**, 19 leave the
+  metric unspecified or unmentioned, and 2 describe an alignment-based measure.
+  The metric is therefore usually right where it is stated at all — the failure
+  above is atypical, not representative.
+- **37 of 56 describe enforcing diversity in the top-100**, while in the measurable
+  subset every top list is more redundant than its own library.
+- Only **18 of 56** report running the organisers' `verify_submission.py`, the one
+  check that would catch format and screening problems before submission.
+
+The writeups are the authors' own text and are not redistributed here; only
+derived features are committed, in `data/writeup_features.json`.
+
+## Method and literature overlay
+
+Each submission was described from its repository text and code, and the named
+tools were looked up in OpenAlex. Matching short acronyms is where this nearly
+went wrong: a relevance search returned a cosmic-microwave-background paper for
+`QMAP`, a mouse memory study for `CAMP` and a plant bZIP protein for `APEX`. A
+work is kept only when the tool name appears in the matched title *and* the work
+is about peptides, which resolves 17 of 25 tools and leaves the rest explicitly
+unresolved.
+
+![Effect sizes for each declared comparison](results/fig4_method_effects.png)
+
+Three comparisons were declared before the join was inspected; none separates
+the submissions.
+
+- **A declared diversity step makes no difference.** 16 of 23 submissions implement
+  clustering, similarity capping or per-cluster quotas when choosing the
+  top-100, and their redundancy is indistinguishable from the rest
+  (rank-biserial -0.16, 95% CI [-0.73, +0.43], q = 0.78). The mechanisms
+  are present and they do not work.
+- Ranking with a published oracle does not explain the charge shift
+  (+0.17 [-0.32, +0.63], q = 0.78), and nor does an explicit charge rule
+  (-0.08 [-0.57, +0.44], q = 0.78).
+
+One exploratory comparison is suggestive: the 10 submissions ranking with APEX
+have a larger median charge shift than the rest (+0.49 [+0.05, +0.86], p = 0.051).
+
+### A structural observation
+
+APEX is the activity model of the de la Fuente-Nunez laboratory, a challenge
+co-organiser, and its published use — generate 50,000 candidates, rank with
+APEX, synthesise the top ones — is the shape of the challenge's own submission
+format. Close to half the submissions analysed here rank with it. That is not
+misconduct and not a claim about intent; it is a property of the dataset, since
+the entrants' selection step and the organisers' prior work are not independent.
+
+### Power
+
+With 23 submissions these comparisons detect only large effects. A null means
+"not separated at this size", not "no difference".
 
 ## Submissions analysed
-
-All 20 of 20 top-100 lists are subsets of the library
-committed beside them, so each pair is internally consistent. Every library
-contains 50,000 unique sequences.
-
-Note that a repository may commit a run other than the one it submitted. For
-one submission with several retained runs, the committed libraries differ
-measurably from each other while their top lists barely do; results below refer
-to the committed artefacts at the pinned commit, not necessarily to the
-submitted ones.
 
 | Repository | License | Commit | Cliff's delta, charge/residue | Redundancy (SD) | Descriptors shifted |
 |---|---|---|---|---|---|
@@ -120,100 +220,42 @@ submitted ones.
 | `braxtonmensah/amp-challenge-2027-entry` | MIT | `79d2cf6a` | +0.138 | 13.9 | 1 |
 | `seclemens/AmpGPT2-AMP-Challenge-2027-Submission-test` | MIT | `010398e1` | +0.110 | 7.8 | 3 |
 | `reeshabh-rk/amp-challenge-2027` | MIT | `b80973ae` | +0.047 | 15.6 | 2 |
+| `dumEinstein/amp-challenge-submission` | MIT | `f2d72337` | -0.028 | 22.0 | 2 |
+| `Qingquan173/qiushi-amp-challenge` | NOASSERTION | `25e1388d` | -0.116 | 9.4 | 4 |
 | `lakshgoel5/amp_challenge` | BSD-3-Clause | `6ffb3fd1` | -0.178 | 0.8 | 0 |
 | `Ascaris-Equi/ampres` | MIT | `28c95183` | -0.248 | 6.6 | 3 |
 | `Rebell-Leader/AMP-Challenge` | MIT | `c72e34c0` | -0.288 | 6.8 | 5 |
+| `matevz-kovacic/amp-challenge-full-tier` | MIT | `4b64aa8b` | -0.332 | 2.8 | 2 |
 
 ## Reproducing
 
 ```bash
 uv sync
 uv run python scripts/run_phase0.py
+uv run python scripts/run_overlay.py
+uv run python scripts/run_reference_pressure.py
+uv run python scripts/make_figures.py
 ```
 
-Discovery, download and analysis take a few minutes on one core. Pass
-`--refresh` to re-run submission discovery instead of using the stored
-manifest. A `GITHUB_TOKEN` in the environment raises the API rate limit but is
-not required.
+Discovery, download and analysis take a few minutes on one core. A `GITHUB_TOKEN`
+raises the API rate limit but is not required.
 
 ## Data and attribution
 
-No third-party sequence data is redistributed. `data/manifest.json` records the
-repository, file path and commit SHA of every analysed file, and the fetcher
-pulls them from GitHub at that pinned commit. Of the 20 analysed repositories,
-16 are MIT, 3 are BSD-3-Clause and one carries no license statement; contents
-are referenced, never copied here.
+No third-party sequence data and no writeup text is redistributed.
+`data/manifest.json` records the repository, file path and commit SHA of every
+analysed file, and the fetcher pulls them from GitHub at that pinned commit.
 
 ## Method notes
 
 - **Net charge** is the side-chain sum at pH 7.0 with K and R at +1, H at +0.1,
-  D and E at -1. Free termini contribute +1 and -1, which cancel, as the
-  challenge requires linear peptides with free termini.
-- **Hydrophobic moment** is the Eisenberg consensus moment, maximum over
-  sliding windows of 11 residues at 100 degrees per residue.
-- **Sequence similarity** is the indel-based normalised similarity, which is
-  what `Levenshtein.ratio` computes and what the challenge rules call the
-  Levenshtein ratio.
-- **Cliff's delta threshold** of 0.33 follows Romano et al. (2006) for a medium
-  effect. It is declared before the analysis, not chosen from the results.
-
-## Method and literature overlay
-
-Each submission was described from its own repository text and code — generator
-family, what the ranking score is, which named predictors it calls, whether the
-top-100 selection enforces diversity — and the named tools were looked up in
-OpenAlex. The descriptors live in `data/method_features.json` and the matched
-works in `data/literature.json`.
-
-**Matching named tools to papers is where this nearly went wrong.** A relevance
-search on a short acronym returns topically plausible nonsense: `QMAP` matched a
-cosmic-microwave-background paper, `CAMP` matched a mouse memory study, `APEX` a
-plant bZIP protein. The resolver therefore keeps a work only when the tool name
-appears in the matched title *and* the work is about peptides, which resolves
-17 of 25 tools and leaves the rest explicitly unresolved rather than wrong.
-
-### What the overlay shows
-
-![Effect sizes for each declared comparison](results/fig4_method_effects.png)
-
-Three comparisons were declared before the join was inspected; none of them
-separates the submissions.
-
-- **A declared diversity step makes no difference.** 14 of 20 submissions
-  implement clustering, similarity capping or per-cluster quotas when choosing
-  the top-100. Their redundancy excess is indistinguishable from the rest:
-  rank-biserial -0.02, 95% CI [-0.67, +0.62],
-  p = 0.97. Median excess is +13.0 SD with a diversity step
-  against +11.5 SD without. The mechanisms are present and they do not work.
-- **Ranking with a published oracle does not explain the charge shift**
-  (rank-biserial +0.19 [-0.33, +0.70], q = 0.74).
-- **Nor does an explicit charge rule**, and the point estimate runs the other way:
-  submissions that reason about charge explicitly shift *less*
-  (-0.21 [-0.76, +0.38], q = 0.74),
-  median +0.31 against +0.70.
-
-One exploratory comparison is suggestive and is reported as exploratory, not as
-a result: the 9 submissions that rank with APEX have a median charge shift of
-+0.70 against +0.18 for the rest
-(+0.52 [+0.03, +0.92], p = 0.058).
-
-### A structural observation
-
-APEX is the deep-learning activity model of the de la Fuente-Nunez laboratory,
-which co-organises the challenge. Its published use — generate 50,000 candidate
-sequences, filter and rank them with APEX, synthesise the top ones — is the same
-shape as the challenge's own submission format. Close to half the submissions
-analysed here rank with it. That is not misconduct and not a finding about
-anyone's intent; it is a property of the dataset that any analysis of these
-submissions has to carry, because the entrants' selection step and the
-organisers' prior work are not statistically independent.
-
-### Power
-
-With 20 submissions these comparisons detect only large effects. A null here
-means "not separated at this size", not "no difference". The interesting null is
-the first one, because the mechanism it tests is explicitly implemented and
-still leaves no trace.
+  D and E at -1; free termini cancel.
+- **Hydrophobic moment** is the Eisenberg consensus moment, maximum over sliding
+  windows of 11 residues at 100 degrees per residue.
+- **Sequence similarity** is the indel-based normalised similarity, which is what
+  `Levenshtein.ratio` computes and what the rules call the Levenshtein ratio.
+- **Cliff's delta threshold** of 0.33 follows Romano et al. (2006) and was
+  declared before the analysis.
 
 ## Development
 
@@ -225,16 +267,15 @@ uv run ruff format --check src scripts
 uv run ty check src scripts --error all
 ```
 
-Ruff runs with `select = ["ALL"]`; the only lint rules switched off are the two
-that contradict the formatter and the per-file copyright header. `ty` runs with
-every rule raised to error, and warnings fail the run.
+Ruff runs with `select = ["ALL"]`; the only rules switched off are the two that
+contradict the formatter and the per-file copyright header. `ty` runs with every
+rule raised to error, and warnings fail the run.
 
 ## Status
 
 Phase 0 is complete. Phase 1 — executing the submissions, checking byte-level
-reproducibility against the organisers' `verify_submission.py`, and scoring all
-libraries on a common footing with [seqme](https://github.com/szczurek-lab/seqme)
-— has not started.
+reproducibility against the organisers' validator, and scoring all libraries on
+a common footing with seqme — has not started.
 
 This is an independent analysis and is not affiliated with the challenge
 organisers.

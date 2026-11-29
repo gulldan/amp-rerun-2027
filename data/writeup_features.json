@@ -1,0 +1,923 @@
+[
+ {
+  "team_or_authors": "Laksh Goel, Arnav Raj, Vijay Balaji",
+  "affiliation": "IIT Delhi",
+  "repository_url": "https://github.com/lakshgoel5/amp_challenge",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "Authenticity",
+   "Conformity",
+   "FBD (Fr\u00e9chet distance to known AMPs)",
+   "FKEA proxy"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": false,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "amp-challenge-complete-submission.md"
+ },
+ {
+  "team_or_authors": "Yu-Hsin Chen",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "10-species MIC head (ESM2 LoRA)",
+   "human-RBC HC50 head (ESM2 LoRA)"
+  ],
+  "mentions_identity_screen": false,
+  "identity_metric_stated": "not_mentioned",
+  "explicit_diversity_step": false,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "amp-challenge-druggable.md"
+ },
+ {
+  "team_or_authors": "Harsh Mulodhia, Drona Manan Bajaj",
+  "affiliation": "",
+  "repository_url": "https://github.com/HarshMulodhia/amp-ctmc-2027",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "Fine-tuned ESM-2 (facebook/esm2_t12_35M_UR50D) multitask property model predicting AMP probability, hemolysis probability, log2 HC50, and per-strain log2 MIC"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "amp-ctmc-2027.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "APEX pathogen ensemble"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "alignment_based",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "amp-diffusion-with-evolutionary-refinement-and-ape.md"
+ },
+ {
+  "team_or_authors": "Harry, Arsalaan",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "random forest",
+   "LightGBM classifier",
+   "cosine-similarity neighbour estimator",
+   "ESM-2 esm2_t6_8M_UR50D"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": true,
+  "file": "amp-harry-arsalaan-writeup.md"
+ },
+ {
+  "team_or_authors": "DeShPet (Marko Njirjak, Goran Mau\u0161a, Daniela Kalafatovic)",
+  "affiliation": "University of Rijeka - Faculty of Engineering",
+  "repository_url": "",
+  "generator_family": "evolutionary_or_ga",
+  "ranking_oracle_named": [
+   "convolutional-bidirectional LSTM classifier"
+  ],
+  "mentions_identity_screen": false,
+  "identity_metric_stated": "not_mentioned",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "amp-microevolution.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "https://github.com/Fakhretdinov-A/ampforge/",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "surrogate potency scorer (GRAMPA-trained per-Gram-class MIC regressors)",
+   "pharmacophore geometry score",
+   "predicted safety window (hemolysis model)",
+   "APEX-pathogen (organisers' AMP-Diffusion starter kit ensemble, used for comparison)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "ampforge-compact-conditional-peptide-lm-with-byte.md"
+ },
+ {
+  "team_or_authors": "IMI M\u00fcnster",
+  "affiliation": "IMI M\u00fcnster",
+  "repository_url": "",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "APEX"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "ampgpt2-submission.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "https://github.com/Li-Lab-SJTU/XAMP",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "XAMP",
+   "HemoPI2",
+   "APEX"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "ampsequill-writing-a-50000-peptide-library-with.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "https://github.com/dumEinstein/amp-challenge-submission",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "amPEPpy"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "challenge-submission.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "XGBoost regressor over ESM-2 embeddings (esm2_t12_35M_UR50D) and physicochemical descriptors predicting log10 MIC"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "cmd-amp-conditioned-masked-discrete-diffusion-wit.md"
+ },
+ {
+  "team_or_authors": "Scott A. Jarmusch",
+  "affiliation": "Technical University of Denmark",
+  "repository_url": "https://github.com/scottjarmusch/collagen-amp-challenge-2027",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "AMP probability predictor (Veltri AMP/non-AMP data)",
+   "E. coli MIC predictor (GRAMPA)",
+   "Toxicity/hemolysis predictor (Hemolytik2/HydrAMP)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "collagen-domain-adapted-amp-generation.md"
+ },
+ {
+  "team_or_authors": "Matev\u017e Kova\u010di\u010d",
+  "affiliation": "",
+  "repository_url": "https://github.com/matevz-kovacic/amp-challenge-full-tier",
+  "generator_family": "hybrid",
+  "ranking_oracle_named": [
+   "hemolysis classifier (logistic)",
+   "hemolysis classifier (trees)",
+   "physicochemical desirability heuristic"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "consensus-AMP-library.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "https://github.com/eightmm/amp-challenge",
+  "generator_family": "rule_based_or_random",
+  "ranking_oracle_named": [
+   "DRAMP-derived linear HC50 model",
+   "physicochemical toxicity prior",
+   "ESM2-35M plus physicochemical/context ridge ensemble (experimental, not promoted)",
+   "APEX eight-model MIC ensemble (diagnostic only, not promoted)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "deterministic-amp-generation-with-safety-aware-dra.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "rnn_lstm",
+  "ranking_oracle_named": [
+   "DBAASP-trained MIC regressor",
+   "DBAASP-trained HC50 regressor",
+   "QMAP benchmark homology masks"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "deterministic-lstm-design-with-michc50-based-cand.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "TabPFN",
+   "AMPredictor"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": true,
+  "file": "esmc-flow.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "hybrid",
+  "ranking_oracle_named": [
+   "ESM-2 (facebook/esm2_t6_8M_UR50D)",
+   "AMP classifier",
+   "E. coli activity classifier",
+   "S. aureus activity classifier",
+   "MIC regressor",
+   "HC50 model (excluded from ranking)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "homology-robust-lightweight-amp-generation-and-mul.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "hybrid",
+  "ranking_oracle_named": [
+   "HydrAMP AMP score",
+   "HydrAMP MIC score"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "hydramp-hybrid.md"
+ },
+ {
+  "team_or_authors": "tsato_20260107",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "vae",
+  "ranking_oracle_named": [
+   "HydrAMP MIC prediction head"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "hydramp-reproducible-amp-generation.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "vae",
+  "ranking_oracle_named": [
+   "HydrAMP mic head (probability of low MIC against E. coli)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": false,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "hydramp-template-submission.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "rnn_lstm",
+  "ranking_oracle_named": [
+   "amPEPpy Random Forest (composition-transition-distribution descriptors)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "lstm-ae-jitter.md"
+ },
+ {
+  "team_or_authors": "VINCI",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "MLP on ESM-2 + QSAR features",
+   "BiLSTM on ESM-2 embeddings"
+  ],
+  "mentions_identity_screen": false,
+  "identity_metric_stated": "not_mentioned",
+  "explicit_diversity_step": false,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "new-writeup-1785835008977.md"
+ },
+ {
+  "team_or_authors": "littlestronomer (G\u00f6kt\u00fcrk Bat\u0131n Dervi\u015fo\u011flu)",
+  "affiliation": "Istanbul Technical University",
+  "repository_url": "https://github.com/littlestronomer/amp_challenge_2027",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "ESM-2 35M",
+   "ESM-2 8M",
+   "ESM-2 650M"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "new-writeup-1788014330168.md"
+ },
+ {
+  "team_or_authors": "beforesunset",
+  "affiliation": "",
+  "repository_url": "https://github.com/Fethian/amp-challenge-2027-full-track",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "composition models (logistic regression + histogram gradient boosting)",
+   "ESM2 (facebook/esm2_t12_35M_UR50D)",
+   "ESM2-150M",
+   "ANKH"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": true,
+  "file": "new-writeup-1788164275654.md"
+ },
+ {
+  "team_or_authors": "Siddhant Poudyal, Gautam Ahuja, Chetana Baliga, Aurosikha Das, Saugata Hazra, Rik Ganguly (Hazra Group)",
+  "affiliation": "Indian Institute of Technology Roorkee; Ashoka University; Ramaiah University of Applied Sciences",
+  "repository_url": "https://github.com/siddhantp2807/amp-challenge-2027",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "MIC regressor/potency ranker"
+  ],
+  "mentions_identity_screen": false,
+  "identity_metric_stated": "not_mentioned",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "new-writeup-1788465212526.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "vae",
+  "ranking_oracle_named": [
+   "APEX",
+   "HemoPI2",
+   "ESM-2",
+   "PepSySco"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": false,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "new-writeup-1788876948783.md"
+ },
+ {
+  "team_or_authors": "McKinnon",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "LLAMP",
+   "APEX 1.1",
+   "OmegAMP classifier",
+   "HemoPI2",
+   "ToxinPred3"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "new-writeup-1789657381457.md"
+ },
+ {
+  "team_or_authors": "Mikita",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "evolutionary_or_ga",
+  "ranking_oracle_named": [
+   "XGBoost regressors (log10 MIC Gram-negative, log10 MIC Gram-positive, log10 HC50)"
+  ],
+  "mentions_identity_screen": false,
+  "identity_metric_stated": "not_mentioned",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "new-writeup-1789930983541.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "ESM-2 150M embeddings bilinear head (MIC and HC50 scorer)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "new-writeup-1790453133843.md"
+ },
+ {
+  "team_or_authors": "Alireza Noroozi",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "Macrel",
+   "AMP-Scanner",
+   "AMPlify",
+   "APEX",
+   "HydrAMP"
+  ],
+  "mentions_identity_screen": false,
+  "identity_metric_stated": "not_mentioned",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790578297646.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "Eisenberg alpha-helical hydrophobic moment",
+   "ESM-2 pseudo-perplexity (facebook/esm2_t6_8M_UR50D)",
+   "fine-tuned generative likelihood",
+   "cationic charge density"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790598607680.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "gradient-boosted regressors"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790615374823.md"
+ },
+ {
+  "team_or_authors": "Voka/HSE Team",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "evolutionary_or_ga",
+  "ranking_oracle_named": [
+   "amPEPpy",
+   "AMPredictor",
+   "AMPlify",
+   "in-house ESM-2/XGBoost per-strain MIC ensemble"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": true,
+  "file": "new-writeup-1790617455101.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "hybrid",
+  "ranking_oracle_named": [
+   "Random forest activity classifier",
+   "Random forest hemolysis classifier",
+   "APEX ensemble (MIC prediction)",
+   "Constrained determinantal point process selector"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790621817769.md"
+ },
+ {
+  "team_or_authors": "CadenTann",
+  "affiliation": "",
+  "repository_url": "https://github.com/cadentann/amp-challenge-2027-entry",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "APEX",
+   "ANIA"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": false,
+  "claims_novelty": true,
+  "reports_validation_run": true,
+  "file": "new-writeup-1790631208922.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "APEX-pathogen",
+   "ESM-2 (facebook/esm2_t12_35M_UR50D)",
+   "gradient-boosted ensembles (DBAASP/GRAMPA/HemoPI2-trained)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790644987297.md"
+ },
+ {
+  "team_or_authors": "Braxton Mensah",
+  "affiliation": "Indiana University Bloomington",
+  "repository_url": "https://github.com/braxtonmensah/amp-challenge-2027-entry",
+  "generator_family": "rule_based_or_random",
+  "ranking_oracle_named": [
+   "net charge",
+   "mean hydrophobicity (Eisenberg)",
+   "Kyte-Doolittle GRAVY",
+   "amPEPpy (seqme-amPEPpy, direction check only, not used as selection objective)",
+   "descriptor ridge model (tested, not shipped)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "alignment_based",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790648908333.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "GRAMPA",
+   "HemoPI2"
+  ],
+  "mentions_identity_screen": false,
+  "identity_metric_stated": "not_mentioned",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790711653619.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "hybrid",
+  "ranking_oracle_named": [
+   "random forest (ESM2-8M embeddings + 10 physicochemical descriptors) predicting E. coli MIC"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790733397663.md"
+ },
+ {
+  "team_or_authors": "AMP2027",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "vae",
+  "ranking_oracle_named": [
+   "APEX-pathogen"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790765710680.md"
+ },
+ {
+  "team_or_authors": "Aarav Mehta",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "APEX"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790772940345.md"
+ },
+ {
+  "team_or_authors": "Grzegorz Siudak, Pawel Skiers",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "APEX Predictor"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790793936903.md"
+ },
+ {
+  "team_or_authors": "Team Dino - Jongwon Im, Hannah Kim, Linda Chen",
+  "affiliation": "",
+  "repository_url": "https://github.com/impala9397-hub/amp-challenge-dino",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "ESM2-650M",
+   "APEX",
+   "MBC-Attention",
+   "AMPredictor",
+   "Deep-AMP"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "new-writeup-1790796514911.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "APEX"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790799006325.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "hybrid",
+  "ranking_oracle_named": [
+   "AMPlify",
+   "MBC-Attention"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "new-writeup-1790804182132.md"
+ },
+ {
+  "team_or_authors": "Ola Gwiazda",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "vae",
+  "ranking_oracle_named": [
+   "SenseXAMP",
+   "XGBoost hemolytic classifier"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": false,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "pepglider-model.md"
+ },
+ {
+  "team_or_authors": "Vadim Borisov, PhD",
+  "affiliation": "",
+  "repository_url": "https://github.com/unnir/amp-novelty",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "seqme",
+   "APEX",
+   "bootstrap-ensemble quantiles (MIC, HC50 predictors)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": true,
+  "file": "peptide-antimicrobial-library-by-set-level-selecti.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "evolutionary_or_ga",
+  "ranking_oracle_named": [
+   "APEX-pathogen (Wan et al. 2024)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": true,
+  "file": "phage-lysin-evolutionary-generator.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "https://github.com/ai-chem/AMP_competition.git",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "LightGBM ranking model trained on GRAMPA MIC measurements with ESM-2 embeddings and physicochemical descriptors",
+   "ESM-2-based censored regression model predicting HC50 hemolytic safety"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": false,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "physicochemically-conditioned-generation-of-antimi.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "Ridge regression (overall MIC)",
+   "Ridge regression (Gram-positive)",
+   "Ridge regression (Gram-negative)",
+   "Ridge regression (ESKAPE-genus)",
+   "Ridge regression (hemolytic HC50)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "plm-guided-masked-resampling-for-antimicrobial-pep.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "https://github.com/whippeddev/amp-challenge-2027",
+  "generator_family": "protein_language_model",
+  "ranking_oracle_named": [
+   "tsAMP-CS",
+   "LLAMP",
+   "APEX",
+   "Deep-AMP"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "plum-generation-with-staged-antimicrobial-peptide.md"
+ },
+ {
+  "team_or_authors": "Qiushi Engine Team (Wenhao Li, Shuxing Yang, Jincheng Mi, Fujia Chen, Yuang Pan, Rui Zhao, Zichen Li, Junyao Wu, Shenzhan Hong, Yaqi Li, Yize Wang, Kaihao Zhu, Taowen Deng, Junjie Yang, Hongsheng Chen, Yihao Yang)",
+  "affiliation": "College of Information Science and Electronic Engineering, Zhejiang University",
+  "repository_url": "https://github.com/Qingquan173/qiushi-amp-challenge",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "APEX-pathogen",
+   "HemoPI2"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "qiushi-amp-conditional-generation.md"
+ },
+ {
+  "team_or_authors": "hironakayama",
+  "affiliation": "",
+  "repository_url": "https://github.com/hirofuminakayama/amp-2026-submission",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "APEX",
+   "five supervised MIC predictors (physicochemical features or ESM2 representations)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "unspecified",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": true,
+  "file": "robust-apex-qd-reproducible-amp-generation-with-c.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "transformer_from_scratch",
+  "ranking_oracle_named": [
+   "APEX Pathogen model",
+   "OmegAMP"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": true,
+  "reports_validation_run": false,
+  "file": "silp-for-amp-design.md"
+ },
+ {
+  "team_or_authors": "The AMPliFires",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "diffusion",
+  "ranking_oracle_named": [
+   "APEX (Wan et al. 2024)"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "the-amplifiers.md"
+ },
+ {
+  "team_or_authors": "",
+  "affiliation": "",
+  "repository_url": "",
+  "generator_family": "hybrid",
+  "ranking_oracle_named": [
+   "category-balanced metric percentiles"
+  ],
+  "mentions_identity_screen": true,
+  "identity_metric_stated": "levenshtein_ratio",
+  "explicit_diversity_step": true,
+  "claims_novelty": false,
+  "reports_validation_run": false,
+  "file": "vq-vae-and-dima-for-amp-candidate-generation.md"
+ }
+]
