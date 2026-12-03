@@ -1,0 +1,22 @@
+[
+  { "rank": 1, "writeup": "ampgpt2-submission.md", "score": 38.86 },
+  { "rank": 2, "writeup": "physicochemically-conditioned-generation-of-antimi.md", "score": 36.61 },
+  { "rank": 3, "writeup": "new-writeup-1790621817769.md", "score": 32.19 },
+  { "rank": 4, "writeup": "new-writeup-1790644987297.md", "score": null },
+  { "rank": 5, "writeup": "silp-for-amp-design.md", "score": null },
+  { "rank": 6, "writeup": "ampforge-compact-conditional-peptide-lm-with-byte.md", "score": null },
+  { "rank": 7, "writeup": "lstm-ae-jitter.md", "score": 27.05 },
+  { "rank": 8, "writeup": "amp-ctmc-2027.md", "score": null },
+  { "rank": 9, "writeup": "amp-harry-arsalaan-writeup.md", "score": null },
+  { "rank": 10, "writeup": "qiushi-amp-conditional-generation.md", "score": null },
+  { "rank": 11, "writeup": "new-writeup-1790453133843.md", "score": null },
+  { "rank": 12, "writeup": "new-writeup-1790617455101.md", "score": 24.56 },
+  { "rank": 13, "writeup": "new-writeup-1790799006325.md", "score": null },
+  { "rank": 14, "writeup": "new-writeup-1788014330168.md", "score": null },
+  { "rank": 15, "writeup": "peptide-antimicrobial-library-by-set-level-selecti.md", "score": 23.21 },
+  { "rank": 16, "writeup": "new-writeup-1790765710680.md", "score": 23.11 },
+  { "rank": 17, "writeup": "cmd-amp-conditioned-masked-discrete-diffusion-wit.md", "score": null },
+  { "rank": 18, "writeup": "new-writeup-1790796514911.md", "score": null },
+  { "rank": 19, "writeup": "new-writeup-1790578297646.md", "score": null },
+  { "rank": 20, "writeup": "new-writeup-1790648908333.md", "score": 22.54 }
+]

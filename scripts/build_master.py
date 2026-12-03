@@ -28,6 +28,7 @@ GROUPS = {
     "writeup_*": "features extracted from the matched competition writeup",
     "outcome_*": "phase 0 measurements of the library-to-top-100 step",
     "reference_*": "closeness of the top-100 to the challenge reference set",
+    "leaderboard_*": "where the submission sits on the published phase 1 leaderboard",
 }
 
 

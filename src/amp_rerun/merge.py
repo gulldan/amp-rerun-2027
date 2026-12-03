@@ -107,6 +107,10 @@ def build_master(
     outcomes = outcomes.rename({c: f"outcome_{c}" for c in outcomes.columns if c != "repo"})
     reference = pl.read_csv(results / "reference_similarity.csv")
     reference = reference.rename({c: f"reference_{c}" for c in reference.columns if c != "repo"})
+    leaderboard = pl.read_csv(results / "leaderboard_placement.csv")
+    leaderboard = leaderboard.rename(
+        {c: f"leaderboard_{c}" for c in leaderboard.columns if c != "repo"}
+    )
 
     master = (
         meta.filter(pl.col("owner") != ORGANISER)
@@ -117,6 +121,7 @@ def build_master(
         .join(writeup, on="repo", how="left")
         .join(outcomes, on="repo", how="left")
         .join(reference, on="repo", how="left")
+        .join(leaderboard, on="repo", how="left")
     )
     master = master.with_columns(
         has_outcomes=pl.col("outcome_n_library").is_not_null(),

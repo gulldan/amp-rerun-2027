@@ -1,0 +1,19 @@
+test,subset,quantity,n,estimate,ci_lo,ci_hi,p
+spearman_vs_rank,high-confidence matches,charge/residue shift (signed),5,-0.3,,,0.623837664781073
+spearman_vs_rank,high-confidence matches,charge/residue shift (absolute),5,-0.49999999999999994,,,0.3910022189557703
+spearman_vs_rank,high-confidence matches,top-100 redundancy (SD above library),5,-0.8999999999999998,,,0.03738607346849874
+spearman_vs_rank,high-confidence matches,descriptors shifted (0-8),5,0.09999999999999999,,,0.8728885715695384
+spearman_vs_rank,high-confidence matches,top-100 self-similarity,5,0.7,,,0.1881204043741873
+spearman_vs_rank,high-confidence matches,length shift,5,-0.6,,,0.28475697986529386
+spearman_vs_rank,weak matches admitted,charge/residue shift (signed),8,-0.261904761904762,,,0.5309228615658009
+spearman_vs_rank,weak matches admitted,charge/residue shift (absolute),8,-0.3571428571428572,,,0.3851206435562562
+spearman_vs_rank,weak matches admitted,top-100 redundancy (SD above library),8,-0.4285714285714286,,,0.2894032248467902
+spearman_vs_rank,weak matches admitted,descriptors shifted (0-8),8,-0.20359646452525404,,,0.6286746732890386
+spearman_vs_rank,weak matches admitted,top-100 self-similarity,8,0.4285714285714286,,,0.2894032248467902
+spearman_vs_rank,weak matches admitted,length shift,8,-0.2380952380952381,,,0.5701563208157682
+rank_biserial_top20_membership,in top 20 (n=8) vs outside (n=6),charge/residue shift (signed),14,0.375,-0.29166666666666663,0.875,0.2823842823842824
+rank_biserial_top20_membership,in top 20 (n=8) vs outside (n=6),charge/residue shift (absolute),14,0.125,-0.5416666666666667,0.7083333333333333,0.7545787545787546
+rank_biserial_top20_membership,in top 20 (n=8) vs outside (n=6),top-100 redundancy (SD above library),14,0.0,-0.7083333333333333,0.7083333333333333,1.0
+rank_biserial_top20_membership,in top 20 (n=8) vs outside (n=6),descriptors shifted (0-8),14,0.25,-0.375,0.7916666666666667,0.47076833896591896
+rank_biserial_top20_membership,in top 20 (n=8) vs outside (n=6),top-100 self-similarity,14,0.5,-0.08333333333333337,0.9166666666666667,0.14185814185814188
+rank_biserial_top20_membership,in top 20 (n=8) vs outside (n=6),length shift,14,-0.25,-0.8333333333333334,0.41666666666666674,0.4908424908424909

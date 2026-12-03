@@ -92,6 +92,34 @@ one set — the same quantity as the redundancy column, applied to a single set.
 What this repository adds is the paired form: the top list against a
 size-matched random draw from the library that produced it.
 
+**The published phase 1 scores do not test the result above.** The organisers'
+leaderboard is now public: one Aggregation Score per submission, computed on the
+50,000-sequence library, with the top 20 advancing to the wet lab. The quantity
+measured here is the library-to-top-100 step, which that score barely sees.
+
+Placing this cohort on that leaderboard is harder than it looks. Of the 20
+published places, 14 writeups can be matched to a repository and 6 to none. Of
+the 23 submissions analysed here, **5 carry a firm, unique match** (ranks 1, 2,
+10, 15, 20), 3 more are matched to a ranked writeup only at lower confidence, 6
+are matched only to writeups outside the top 20, and 9 have no writeup at all.
+Admitting the weaker matches raises the placed count to 8, but two of those
+repositories then claim two places each, so at least one of those matches is
+wrong. The map is loose in general: 7 of the 23 are matched to more than one
+writeup, one of them to seven. The map is `data/writeup_repo_map.json`; the ranks
+are `data/phase1_leaderboard.json`, transcribed from the organisers' comment on
+each ranked writeup because the leaderboard table itself is rendered
+client-side.
+
+On the 5 firmly placed submissions no phase-0 quantity tracks the rank. Six
+quantities give Spearman rho from -0.90 to +0.70; the one nominal p below 0.05
+(top-100 redundancy, rho = -0.90, p = 0.04) is one of six tests, falls to
+rho = -0.43 when the weaker matches are admitted, and is contradicted by the raw
+self-similarity of the same top lists pointing the other way (rho = +0.70).
+Splitting the 14 matched submissions by top-20 membership separates nothing
+(|rank-biserial| <= 0.50, all p >= 0.14). At this size that is an underpowered
+null, not evidence either way. The wet-lab phase, which measures MIC and HC50 on
+the top-100 lists themselves, is the test.
+
 ## Does the 80% identity cap explain the redundancy?
 
 The rules cap every top-100 candidate at 80% Levenshtein ratio against the
@@ -230,12 +258,12 @@ With 23 submissions these comparisons detect only large effects. A null means
 ## The merged dataset
 
 Every layer is joined into one row per entrant repository in
-[`results/master_table.csv`](results/master_table.csv) — 43 rows, 73 columns —
+[`results/master_table.csv`](results/master_table.csv) — 43 rows, 77 columns —
 with a data dictionary in `results/master_table_dictionary.md`. Coverage differs
 by layer and is carried as explicit flags rather than by dropping rows:
-method descriptors for all 43, a matched writeup for 23, phase 0 outcomes and
-reference measurements for 23. A null means the layer was never collected
-for that row, not that the value is zero.
+method descriptors for all 43, a matched writeup for 23, phase 0 outcomes,
+reference measurements and leaderboard placement for 23. A null means the layer
+was never collected for that row, not that the value is zero.
 
 Writeups were matched to repositories by the repository URL where the writeup
 gives one, and otherwise by team name, model name and distinctive method
@@ -269,6 +297,7 @@ uv sync
 uv run python scripts/run_phase0.py
 uv run python scripts/run_overlay.py
 uv run python scripts/run_reference_pressure.py
+uv run python scripts/run_leaderboard.py
 uv run python scripts/make_figures.py
 uv run python scripts/build_master.py
 ```
@@ -310,9 +339,13 @@ rule raised to error, and warnings fail the run.
 
 ## Status
 
-Phase 0 is complete. Phase 1 — executing the submissions, checking byte-level
-reproducibility against the organisers' validator, and scoring all libraries on
-a common footing with seqme — has not started.
+Phase 0 is complete. This repository's phase 1 — executing the submissions,
+checking byte-level reproducibility against the organisers' validator, and
+scoring all libraries on a common footing with seqme — has not started.
+
+The challenge's own phase 1 is over: the Aggregation Score leaderboard is public
+and the top 20 have advanced to synthesis. Wet-lab results (MIC across 20 strains
+and HC50) are expected in 2027.
 
 This is an independent analysis and is not affiliated with the challenge
 organisers.
